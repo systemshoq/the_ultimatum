@@ -1,0 +1,23 @@
+==========================================
+Story Progress Tracking:
+
+	* Progress is stored in a variable "story_progress"
+		- variable is a number from 0-10, decimals are possible
+		- presently, this variable is added to by specific class of game object
+		after certain criteria are met
+		
+	* In order to track when certain events happen, rooms and objects within rooms
+	will check this variable and handle events accordingly when certain progress has been
+	made and.
+	
+		**** INDIVIDUAL objects (such as clickable entrance objects) within each room will check the "obj_player.story_progress" variable
+		**** on their own in order to act as they should, when they should 
+		
+	1. Rooms:
+	In the "Room Start" event for obj_player, a Switch Case that switches to current room 
+	and subsequently checks the "obj_player.story_progress" variable.
+	This ties room behaviors (display, narration/special events)
+	
+	
+===========================================
+

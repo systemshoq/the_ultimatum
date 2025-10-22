@@ -1,0 +1,34 @@
+enum PLAYER_STATE {
+	CAN_ACCEPT_INPUT,
+	TEXT_BOX,
+}
+
+enum SCREEN_STATE {
+	STATIONARY,
+	MENU,
+}
+
+strength_base = 10;
+health_base = 10;
+
+// init custom cursor
+window_set_cursor(cr_none);
+cursor_sprite = spr_cursor_pointer;
+
+// conditionals
+can_accept_input = true;
+
+
+
+// track story progress of player, 10 is story completion
+story_progress = 0;
+
+
+// track when rooms have been visited for the first time
+list_of_rooms_visited = ds_list_create();
+is_experiencing_for_the_first_time = false;
+
+//global variables defined
+global.playerState = PLAYER_STATE.CAN_ACCEPT_INPUT;
+global.screenState = SCREEN_STATE.STATIONARY;
+global.player_health = health_base;

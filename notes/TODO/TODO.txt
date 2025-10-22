@@ -1,0 +1,28 @@
+09/08/25:
+
+	*finish rooms leading up to the cabin so dynamic music can be further implemented
+		- Want to loop the initial part of a song on one screen, and immediately start at another
+		position in the same song once the player enters the next screen
+
+DONE
+===========================================
+
+10/21/25:
+
+	Completed:
+		Implemented way to track story progress so that events happen accordingly
+		
+	TODO:
+		Fully implement new Inventory System with new Inventory Room. Test this functionality
+		with "Key" object in first room to track key and inventory, and make sure key does not 
+		reappear after being collected 
+		
+		decide whether key should just be destroyed after picking up or if it should always 
+		exist and just be visible and interactive prior to being picked up.
+	
+		Currently thinking object should always be present, but only be interactive if not yet
+		picked up and entered into inventory. That way, object can remain present even if story
+		progresses a bit and it has not yet been picked up. After it is picked up, it will check 
+		story_progress from then on and never be interactive again since
+		
+		^^^^ Could rework this behavior upon implementation ^^^^

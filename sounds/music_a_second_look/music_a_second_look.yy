@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"music_a_second_look",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":49.5,
+  "name":"music_a_second_look",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Sounds/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"music_a_second_look.wav",
+  "type":0,
+  "volume":1.0,
+}

@@ -1,0 +1,44 @@
+AREA 1 - Cave:
+start in area 1
+read notice:
+ 	"come find me"
+leave cave (go to area 2)
+
+
+
+AREA 2 - forest's edge start:
+start at main road
+follow path to forest's edge
+Fork: 
+	1. Enter Forest (go to area 3)
+	2. Follow path around edge of forest
+		*find cabin, meet man and help cheer him up by helping him clean up inside of cabin
+		*if complete quest, gain some sort of special item necessary to progress through forest
+
+
+
+
+AREA 3 - Forest:
+Vibes are similar to Dark Cloud forest dungeon level
+Get to road block that can only be overcome with item from Cabin Man
+Use item and progress (go to area 4)
+
+
+
+AREA 4 - Forest edge end / Mountain Base:
+Triple Fork:
+	1. Left - Go to Brother 1's sea side cliff house 
+	2. Middle - Ascend Mountain (the way is blocked until you can unite the brothers) ((( go to area 5 )))
+	3. Right - Go to Brother 2's sea side cliff house
+
+
+
+AREA 5 - Mountain Side / Sea Cliffs:
+Road up the mountain is a spiral and you must traverse the entire thing. Only way of knowing you are 
+progressing is seeing landmarks in the sea switch from one side of the screen to the other, and slowing move to bottom of screen as you ascend
+( go to area 6)
+
+
+
+AREA 6 - Mountain Peak:
+You found them (     end     )
