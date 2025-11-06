@@ -47,9 +47,10 @@ if (accept_key and canSkipText) {
 			if (dialogue_option_num > 0) {
 				scr_create_textbox(dialogue_option_link_id[dialogue_option_pos], associatedNPC);	
 			} else {
-				global.playerState = PLAYER_STATE.CAN_ACCEPT_INPUT;
+				global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 			}
 			instance_destroy();	
+			obj_player.can_accept_input = true;
 		}
 	}
 	// if not done typing

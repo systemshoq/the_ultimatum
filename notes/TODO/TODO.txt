@@ -26,3 +26,67 @@ DONE
 		story_progress from then on and never be interactive again since
 		
 		^^^^ Could rework this behavior upon implementation ^^^^
+		
+		
+============================================
+
+11/3/25:
+
+	Completed:
+		Implemented Entrance Objects for use in changing rooms.
+		
+	TODO:
+		Fully implement new Inventory System with new Inventory Room. Test this functionality
+		with "Key" object in first room to track key and inventory, and make sure key does not 
+		reappear after being collected 
+		
+		decide whether key should just be destroyed after picking up or if it should always 
+		exist and just be visible and interactive prior to being picked up.
+	
+		Currently thinking object should always be present, but only be interactive if not yet
+		picked up and entered into inventory. That way, object can remain present even if story
+		progresses a bit and it has not yet been picked up. After it is picked up, it will check 
+		story_progress from then on and never be interactive again since
+		
+		^^^^ Could rework this behavior upon implementation ^^^^
+
+===========================================================
+
+11/4/25:
+	
+	Completed: 
+		When inventory key is pressed, player goes to inventory room and
+		inventory options are drawn to screen. Player can navigate options and underline is 
+		drawn under each option when subsequently on that specific menu_level and position 
+		at each level.
+
+	TODO:
+		Change background of inventory room. 
+		******DONE
+		
+		Utilize player states so when a textbox is on screen, player cannot perform
+		any action other than advance through text.
+		
+		^^^	!!! Added a player state for using the menu so that certain inputs are not tracked while
+				in menu. Need a more elegant solution. Perhaps a single "INPUT" object that tracks 
+				player input for whatever the case may be, so that input tracking does not "change hands"
+				so to speak when player obj is no longer tracking the input.
+				
+==================================================================================
+
+11/5/25:
+
+	Flow of control can be read through obj_player step event. Either player script is controlling input,
+	or a player script is not doing anything and has information as to where player input is controlled
+	at the moment, and by what.
+	
+	TODO:
+	
+		Create "Item" object that inherits from obj_base_game_object. Copy functionality from last game.
+		"Item" object handles the picking up and adding of item to inventory, regardless of what item is.
+		Look to last game implementation for inspiration. Use "item_list" in "obj_itemManager" for information.
+		Best practice might be to simply create seperate object for each item, so that it is obvious in 
+		room editor what is what. This may not be most optimized solution, but never too many instances of
+		objects on screen at any one time, so I can get away with it. Plus it will make my life easier. 
+				
+	

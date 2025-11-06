@@ -1,5 +1,5 @@
-if ((place_meeting(x, y, obj_player) == true)) {
-	obj_player.x = targetPos_x
-	obj_player.y = targetPos_y;
-	room_goto(target_room);
-}
+if (obj_player.can_accept_input and position_meeting(mouse_x, mouse_y, id)) {
+	if (mouse_check_button_pressed(mb_left) and can_accept_input and is_unlocked) { 
+		room = target_room;
+	}
+} 

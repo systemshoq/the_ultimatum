@@ -155,8 +155,8 @@ item_list = {
 
 
 // for item drawing positions
-separation = 32;
-screenBorder = 24;
+separation = 320;
+screenBorder = 240;
 separationBetweenItems = 28;
 
 

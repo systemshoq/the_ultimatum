@@ -1,12 +1,8 @@
 enum OBJ_TYPE {
-	DOOR,
-	
+	ENTRANCE,
+	COLLECTIBLE,
 }
 
-enum TURNBACK_TYPE {
-	TURN_AROUND,
-	PREV_ROOM
-}
 
 
 
@@ -22,6 +18,7 @@ target_room = noone;
 turnBack_bool = false;
 
 can_accept_input = true;	
+
 //alarm[0] = room_speed * 2;
 /*
 // info for fading music out and stopping sounds that are no longer playing

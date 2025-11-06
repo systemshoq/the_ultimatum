@@ -1,6 +1,6 @@
 enum PLAYER_STATE {
-	CAN_ACCEPT_INPUT,
-	TEXT_BOX,
+	NAVIGATING_WORLD,
+	NAVIGATING_INVENTORY
 }
 
 enum SCREEN_STATE {
@@ -13,7 +13,7 @@ health_base = 10;
 
 // init custom cursor
 window_set_cursor(cr_none);
-cursor_sprite = spr_cursor_pointer;
+//cursor_sprite = spr_cursor_pointer;
 
 // conditionals
 can_accept_input = true;
@@ -29,6 +29,7 @@ list_of_rooms_visited = ds_list_create();
 is_experiencing_for_the_first_time = false;
 
 //global variables defined
-global.playerState = PLAYER_STATE.CAN_ACCEPT_INPUT;
+global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 global.screenState = SCREEN_STATE.STATIONARY;
 global.player_health = health_base;
+global.previous_room = noone;

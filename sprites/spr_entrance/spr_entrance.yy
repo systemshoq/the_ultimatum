@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"spr_entrance",
   "bboxMode":0,
   "bbox_bottom":15,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"ae6e61ac-691d-49ea-8a80-e7146ec03afb","name":"ae6e61ac-691d-49ea-8a80-e7146ec03afb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ae6e61ac-691d-49ea-8a80-e7146ec03afb","name":"ae6e61ac-691d-49ea-8a80-e7146ec03afb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -25,14 +25,14 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Entrance",
-    "path":"folders/Rooms/Entrance.yy",
+    "name":"Entrance Object",
+    "path":"folders/Rooms/Entrance Object.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"spr_entrance",
     "autoRecord":true,
     "backdropHeight":768,

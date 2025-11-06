@@ -13,7 +13,7 @@
   "out_tilevborder":2,
   "parent":{
     "name":"Tile Sets",
-    "path":"folders/Rooms/Art/Forests Edge/Tile Sets.yy",
+    "path":"folders/Rooms/3. Forests Edge/Tile Sets.yy",
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",

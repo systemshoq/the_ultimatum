@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"spr_area_begin",
   "bboxMode":0,
   "bbox_bottom":767,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"9387cfa1-29f9-4104-b593-3d9ff5c26710","name":"9387cfa1-29f9-4104-b593-3d9ff5c26710","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9387cfa1-29f9-4104-b593-3d9ff5c26710","name":"9387cfa1-29f9-4104-b593-3d9ff5c26710","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -26,13 +26,13 @@
   "origin":0,
   "parent":{
     "name":"Sprites",
-    "path":"folders/Rooms/Art/Begin/Sprites.yy",
+    "path":"folders/Rooms/1. Begin/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"spr_area_begin",
     "autoRecord":true,
     "backdropHeight":768,

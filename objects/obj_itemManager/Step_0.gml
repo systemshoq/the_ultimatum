@@ -1,8 +1,4 @@
-if (room == room_inventoryScreen_1
-	or room == room_inventoryScreen_2
-	or room == room_inventoryScreen_3) 
-{
-	
+if (room == room_inventoryScreen) {
 	
 	up_key = keyboard_check_pressed(vk_up) or keyboard_check_pressed(ord("W"));
 	down_key = keyboard_check_pressed(vk_down) or keyboard_check_pressed(ord("S"));
@@ -13,29 +9,24 @@ if (room == room_inventoryScreen_1
 	return_key = keyboard_check_pressed(vk_tab);
 	next_screen = keyboard_check_pressed(ord("E"));
 	prev_screen = keyboard_check_pressed(ord("Q"));
-	
+
 	
 	if (return_key) {
 		menu_level = 0;
 		position = 0;
-		obj_player.is_viewing_inventory = false;
-		var _prevRoom = obj_cameraManager.last_camera_info.last_room;
-		room_goto(_prevRoom);
-		global.screenState = SCREEN_STATE.STATIONARY;
-		global.playerState = PLAYER_STATE.CAN_ACCEPT_INPUT;
+		obj_player.visible = true;
+		room_goto(global.previous_room);
+		global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 	}
 	
 	// controls for changing inventory screens
 	switch (room) {
-		case room_inventoryScreen_1: 
+		case room_inventoryScreen: 
 			// store number of options in equipable items
 			options_length = array_length(option[menu_level]);
-			if (next_screen){
-				room_goto(room_inventoryScreen_2);
-			} else if (prev_screen) {
-				room_goto(room_inventoryScreen_3);
-			}
 			break;
+			
+			/*
 		case room_inventoryScreen_2: 
 			// store number of options in equipable items
 			options_length = array_length(option_collectible[menu_level]);
@@ -52,11 +43,13 @@ if (room == room_inventoryScreen_1
 				room_goto(room_inventoryScreen_2);
 			}
 			break;
-		default: break;
+			*/
+		default: 
+			break;
 	}
+	
 
 	// NAVIGATE MENU 
-
 	position += right_key - left_key;
 	if position >= options_length { position = 0 };
 	if position < 0 { position = options_length - 1 };

@@ -1,13 +1,10 @@
 #region //################## Check For Input: Begin ##################\\
-/*if (can_accept_input) {	
-	inventory_key = input_check_pressed("inventory")
-}*/
 
 #endregion //################## Check For Input: End ##################\\
 
 switch (global.playerState) {
-	case PLAYER_STATE.CAN_ACCEPT_INPUT: scr_playerState_canAcceptInput(); break;
-	case PLAYER_STATE.TEXT_BOX: scr_playerState_textBox(); break;
+	case PLAYER_STATE.NAVIGATING_WORLD: scr_playerState_navigatingWorld(); break;
+	case PLAYER_STATE.NAVIGATING_INVENTORY: scr_playerState_navigatingInventory(); break;
 }
 
 /*

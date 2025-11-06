@@ -9,10 +9,13 @@
   "name":"obj_entrance",
   "overriddenProperties":[],
   "parent":{
-    "name":"Entrance",
-    "path":"folders/Rooms/Entrance.yy",
+    "name":"Entrance Object",
+    "path":"folders/Rooms/Entrance Object.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_base_game_object",
+    "path":"objects/obj_base_game_object/obj_base_game_object.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

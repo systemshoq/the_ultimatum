@@ -6,53 +6,26 @@ var _yy = camera_get_view_y(view_camera[0]) + UI_HEIGHT + 24;
 var _sep = separation;
 
 switch (room) {
-		case room_inventoryScreen_1: 
+		case room_inventoryScreen: 
 			for (var i = 0; i <= 2; i++) {
-			for (var j = 0; j <= 4; j++) {
-			if (option[i, j] != pointer_null) {
-				if ( j == 0 and i == 0) {
-					draw_sprite(option[i, j].sprite, 0, _xx + _sep * option[i, j].currentMenuPosition, _yy + _sep * option[i, j].currentMenuLevel);
-					/*if (option[i, j] == item_list.bomb) {
-						var _numOfConsumable = string(global.numberOfBombs);
-						var _numberOfDigits = string_length(_numOfConsumable);
-						var _numOfBombsToPrint = 0;
-		
-						switch (_numberOfDigits) {
-						case 1:
-							_numOfBombsToPrint = "0" + _numOfConsumable;
-							break;
-						case 2:
-							_numOfBombsToPrint = _numOfConsumable;
-							break;
-						}
-						draw_text((_xx_text + _sep * option[i, j].currentMenuPosition) + 8, (_yy_text + _sep * option[i, j].currentMenuLevel) + 10, _numOfBombsToPrint);
-					}
-				*/
-				//draw everything else in the row
-				} else  {
-					draw_sprite(option[i, j].sprite, 0, _xx + _sep * option[i, j].currentMenuPosition, _yy + separationBetweenItems * option[i, j].currentMenuLevel);
+				for (var j = 0; j <= 4; j++) {
+					if (option[i, j] != pointer_null) {
+						if ( j == 0 and i == 0) {
+							draw_sprite(option[i, j].sprite, 0, _xx + _sep * option[i, j].currentMenuPosition, _yy + _sep * option[i, j].currentMenuLevel);
 					
-					/*
-					if (option[i, j] == item_list.bomb) {
-						var _numOfConsumable = string(global.numberOfBombs);
-						var _numberOfDigits = string_length(_numOfConsumable);
-						var _numOfBombsToPrint = 0;
-		
-						switch (_numberOfDigits) {
-						case 1:
-							_numOfBombsToPrint = "0" + _numOfConsumable;
-							break;
-						case 2:
-							_numOfBombsToPrint = _numOfConsumable;
-							break;
+						//draw everything else in the row
+						} else  {
+							draw_sprite(option[i, j].sprite, 0, _xx + _sep * option[i, j].currentMenuPosition, _yy + separationBetweenItems * option[i, j].currentMenuLevel);
+						
 						}
-						draw_text((_xx_text + _sep * option[i, j].currentMenuPosition) + 8, (_yy_text + separationBetweenItems * option[i, j].currentMenuLevel) + 10, _numOfBombsToPrint);
 					}
-						*/
-				}
+				} 
 			}
-		} 
-	}
+			// draw underline cursor
+			draw_sprite(spr_currentItemHighlight, image_index, 128 + (176 * position), 224 + (144 * menu_level));
+
+			
+			break;
 	
 
 			// this allows the text to be drawn with scale values set for sizing
@@ -61,17 +34,16 @@ switch (room) {
 	
 	
 			// draw text for individual item description display
+			/*
 			if (options_length != 0) {
 				if (option[menu_level, position] != pointer_null and option[menu_level, position].equipped == false) {
 					draw_text(itemDesc_x + x_border, itemDesc_y + y_border, option[menu_level, position].description);
 				}
 			}
+			*/
 	
-			// draw underline cursor
-			draw_sprite(spr_currentItemHighlight, image_index, 21 + (32 * position), UI_HEIGHT + 6 + (menu_level * 28));
-	
-	
-			break;
+			
+			/*
 		case room_inventoryScreen_2: 
 			for (var i = 0; i <= 2; i++) {
 				for (var j = 0; j <= 4; j++) {
@@ -105,5 +77,6 @@ switch (room) {
 			// draw underline cursor
 			draw_sprite(spr_currentItemHighlight, image_index, 21 + (32 * position), UI_HEIGHT + 6 + (menu_level * 28));
 			break;
+			*/
 		default: break;
 	}
