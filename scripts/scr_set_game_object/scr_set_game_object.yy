@@ -6,7 +6,7 @@
   "name":"scr_set_game_object",
   "parent":{
     "name":"Scripts",
-    "path":"folders/Interactive Game Objects/Scripts.yy",
+    "path":"folders/Base Game Object/Scripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

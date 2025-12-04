@@ -1,31 +1,26 @@
 draw_set_font(global.font_main);
-var _xx_text = camera_get_view_x(view_camera[0]) + screenBorder;
-var _xx = camera_get_view_x(view_camera[0]) + screenBorder + 4;
-var _yy_text = camera_get_view_y(view_camera[0]) + UI_HEIGHT + 7;
-var _yy = camera_get_view_y(view_camera[0]) + UI_HEIGHT + 24;
-var _sep = separation;
 
 switch (room) {
 		case room_inventoryScreen: 
+		
 			for (var i = 0; i <= 2; i++) {
 				for (var j = 0; j <= 4; j++) {
-					if (option[i, j] != pointer_null) {
+					if (inventory_options[i, j] != pointer_null) {
 						if ( j == 0 and i == 0) {
-							draw_sprite(option[i, j].sprite, 0, _xx + _sep * option[i, j].currentMenuPosition, _yy + _sep * option[i, j].currentMenuLevel);
-					
+							draw_sprite(inventory_options[i, j].sprite, 0, 128 + 176 * inventory_options[i, j].currentMenuPosition, 224 + 144 * inventory_options[i, j].currentMenuLevel);
 						//draw everything else in the row
 						} else  {
-							draw_sprite(option[i, j].sprite, 0, _xx + _sep * option[i, j].currentMenuPosition, _yy + separationBetweenItems * option[i, j].currentMenuLevel);
-						
+							draw_sprite(inventory_options[i, j].sprite, 0, 128 + 176 * inventory_options[i, j].currentMenuPosition, 224 + separationBetweenItems * inventory_options[i, j].currentMenuLevel);
 						}
 					}
 				} 
 			}
+			
 			// draw underline cursor
-			draw_sprite(spr_currentItemHighlight, image_index, 128 + (176 * position), 224 + (144 * menu_level));
+			//draw_sprite(spr_currentItemHighlight, image_index, 128 + (176 * position), 224 + (144 * menu_level));
 
 			
-			break;
+			
 	
 
 			// this allows the text to be drawn with scale values set for sizing
@@ -34,13 +29,14 @@ switch (room) {
 	
 	
 			// draw text for individual item description display
-			/*
-			if (options_length != 0) {
-				if (option[menu_level, position] != pointer_null and option[menu_level, position].equipped == false) {
-					draw_text(itemDesc_x + x_border, itemDesc_y + y_border, option[menu_level, position].description);
+			
+			if (inventory_options_length != 0) {
+				if (inventory_options[menu_level, position] != pointer_null and inventory_options[menu_level, position].equipped == false) {
+					draw_text(itemDesc_x, itemDesc_y, inventory_options[menu_level, position].description);
 				}
 			}
-			*/
+			break;
+			
 	
 			
 			/*

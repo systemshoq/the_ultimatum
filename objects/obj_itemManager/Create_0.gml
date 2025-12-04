@@ -4,26 +4,21 @@ global.font_main = font_main;
 
 item_inventory = array_create(0);
 
-itemDesc_x = 8; 
-itemDesc_y = 105;
+itemDesc_x = 64; 
+itemDesc_y = 560;
 
-x_border = 6;
-y_border = 2;
+x_border = 0;
+y_border = 0;
 
 
 // item constructor
-function create_item(_name, _desc, _spr, _eqpd, _strength, _rightHb, 
-					 _upHb, _downHb, _leftHb, _val, _type, _mnuLvl, _mnuPos,
+function create_item(_name, _desc, _spr, _eqpd, _strength, _val, _type, _mnuLvl, _mnuPos,
 					 _acquired) constructor {
 	name = _name;
 	description = _desc;
 	sprite = _spr;
 	equipped = _eqpd;
 	strength = _strength;
-	mainWeaponRightHitbox = _rightHb
-	mainWeaponUpHitbox = _upHb;
-	mainWeaponDownHitbox = _downHb;
-	mainWeaponLeftHitbox = _leftHb;
 	value = _val;
 	itemType = _type;
 	currentMenuLevel = _mnuLvl;
@@ -33,10 +28,7 @@ function create_item(_name, _desc, _spr, _eqpd, _strength, _rightHb,
 
 
 enum ITEM_TYPE {
-	CONSUMABLE,
 	COLLECTIBLE,
-	PERMANENT_WEAPON,
-	GEM
 }
 
 
@@ -44,58 +36,31 @@ enum ITEM_TYPE {
 // create the items
 item_list = {
 	
-	book : new create_item(
-		"Book",
-		"This is a test item, not real. Idiot!",
-		spr_book,
+	key : new create_item(
+		"Gold Key",
+		"It's gotta open something crazy important",
+		spr_key,
 		false,
-		0,
-		pointer_null,
-		pointer_null,
-		pointer_null,
-		pointer_null,
+		5,
 		0,
 		ITEM_TYPE.COLLECTIBLE,
 		pointer_null,
 		pointer_null,
 		false,
 	),
-	
-	
-	gem_1 : new create_item(
-		"1 Gem",
-		"1 Gem",
-		spr_gem_1,
+	book : new create_item(
+		"Old ass book",
+		"Probably some nice new lingo in here",
+		spr_book,
 		false,
+		5,
 		0,
-		pointer_null,
-		pointer_null,
-		pointer_null,
-		pointer_null,
-		1,
-		ITEM_TYPE.GEM,
+		ITEM_TYPE.COLLECTIBLE,
 		pointer_null,
 		pointer_null,
 		false,
 	),
 	/*
-	sword1 : new create_item(
-		"Short Sword",
-		"It's not long, it's short.",
-		spr_sword1,
-		false,
-		5,
-		spr_ace_rightSword1_HB,
-		spr_ace_upSword1_HB,
-		spr_ace_downSword1_HB,
-		spr_ace_leftSword1_HB,
-		0,
-		ITEM_TYPE.PERMANENT_WEAPON,
-		pointer_null,
-		pointer_null,
-		false,
-	),
-	
 	sword2 : new create_item(
 		"Sharpened Short Sword",
 		"Sharp as hell.",
@@ -150,8 +115,6 @@ item_list = {
 }
 
 
-// hitboxes for items/weapons
-
 
 
 // for item drawing positions
@@ -160,45 +123,25 @@ screenBorder = 240;
 separationBetweenItems = 28;
 
 
-// equipable items 
-option[0, 0] = pointer_null;
-option[0, 1] = pointer_null;
-option[0, 2] = pointer_null;
-option[0, 3] = pointer_null;
-option[0, 4] = pointer_null;
-option[1, 0] = pointer_null;
-option[1, 1] = pointer_null;
-option[1, 2] = pointer_null;
-option[1, 3] = pointer_null;
-option[1, 4] = pointer_null;
-option[2, 0] = pointer_null;
-option[2, 1] = pointer_null;
-option[2, 2] = pointer_null;
-option[2, 3] = pointer_null;
-option[2, 4] = pointer_null;
+// inventory items 
+inventory_options[0, 0] = pointer_null;
+inventory_options[0, 1] = pointer_null;
+inventory_options[0, 2] = pointer_null;
+inventory_options[0, 3] = pointer_null;
+inventory_options[0, 4] = pointer_null;
+inventory_options[1, 0] = pointer_null;
+inventory_options[1, 1] = pointer_null;
+inventory_options[1, 2] = pointer_null;
+inventory_options[1, 3] = pointer_null;
+inventory_options[1, 4] = pointer_null;
+inventory_options[2, 0] = pointer_null;
+inventory_options[2, 1] = pointer_null;
+inventory_options[2, 2] = pointer_null;
+inventory_options[2, 3] = pointer_null;
+inventory_options[2, 4] = pointer_null;
 
-options_length = 0;
+inventory_options_length = 0;
 
-
-
-// collectible items
-option_collectible[0, 0] = pointer_null;
-option_collectible[0, 1] = pointer_null;
-option_collectible[0, 2] = pointer_null;
-option_collectible[0, 3] = pointer_null;
-option_collectible[0, 4] = pointer_null;
-option_collectible[1, 0] = pointer_null;
-option_collectible[1, 1] = pointer_null;
-option_collectible[1, 2] = pointer_null;
-option_collectible[1, 3] = pointer_null;
-option_collectible[1, 4] = pointer_null;
-option_collectible[2, 0] = pointer_null;
-option_collectible[2, 1] = pointer_null;
-option_collectible[2, 2] = pointer_null;
-option_collectible[2, 3] = pointer_null;
-option_collectible[2, 4] = pointer_null;
-
-options_collectible_length = 0;
 
 
 menu_level = 0;

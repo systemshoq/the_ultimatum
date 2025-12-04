@@ -6,7 +6,7 @@
   "name":"scr_component_breakable",
   "parent":{
     "name":"Components",
-    "path":"folders/Interactive Game Objects/Components.yy",
+    "path":"folders/Base Game Object/Components.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Breakable Objects",
-    "path":"folders/Interactive Game Objects/Objects/Breakable Objects.yy",
+    "path":"folders/Base Game Object/Objects/Breakable Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

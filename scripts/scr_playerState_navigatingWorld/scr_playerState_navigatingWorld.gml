@@ -10,7 +10,7 @@ function scr_playerState_navigatingWorld(){
 	if (input_check_pressed("inventory")) {
 		global.previous_room = room;
 		global.playerState = PLAYER_STATE.NAVIGATING_INVENTORY;
-		visible = false;
+		obj_player.visible = false;
 		inventory_key = false;
 		room_goto(room_inventoryScreen);
 	}

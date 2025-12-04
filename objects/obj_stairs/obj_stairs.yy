@@ -7,7 +7,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Velocity",
-    "path":"folders/Interactive Game Objects/Objects/Status Affecting Objects/Velocity.yy",
+    "path":"folders/Base Game Object/Objects/Status Affecting Objects/Velocity.yy",
   },
   "parentObjectId":null,
   "persistent":false,

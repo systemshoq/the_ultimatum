@@ -10,8 +10,8 @@
   "name":"obj_itemManager",
   "overriddenProperties":[],
   "parent":{
-    "name":"Inventory",
-    "path":"folders/Item Management/Inventory.yy",
+    "name":"Item Management",
+    "path":"folders/Item Management.yy",
   },
   "parentObjectId":null,
   "persistent":true,

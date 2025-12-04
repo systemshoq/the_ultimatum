@@ -12,7 +12,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"NPCs",
-    "path":"folders/Interactive Game Objects/Objects/NPCs.yy",
+    "path":"folders/Base Game Object/Objects/NPCs.yy",
   },
   "parentObjectId":null,
   "persistent":false,

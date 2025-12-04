@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Bush",
-    "path":"folders/Interactive Game Objects/Objects/Breakable Objects/Bush.yy",
+    "path":"folders/Base Game Object/Objects/Breakable Objects/Bush.yy",
   },
   "parentObjectId":{
     "name":"obj_breakable_object",

@@ -23,7 +23,7 @@ if (room == room_inventoryScreen) {
 	switch (room) {
 		case room_inventoryScreen: 
 			// store number of options in equipable items
-			options_length = array_length(option[menu_level]);
+			inventory_options_length = array_length(inventory_options[menu_level]);
 			break;
 			
 			/*
@@ -51,8 +51,8 @@ if (room == room_inventoryScreen) {
 
 	// NAVIGATE MENU 
 	position += right_key - left_key;
-	if position >= options_length { position = 0 };
-	if position < 0 { position = options_length - 1 };
+	if position >= inventory_options_length { position = 0 };
+	if position < 0 { position = inventory_options_length - 1 };
 
 	// relative to inventory layout, pressing down will count higher and move 
 	// cursor down and up will count to lower numbers, while still moving cursor up

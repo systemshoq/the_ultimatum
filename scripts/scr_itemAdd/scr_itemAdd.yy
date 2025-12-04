@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_itemAdd",
   "parent":{
-    "name":"Inventory",
-    "path":"folders/Item Management/Inventory.yy",
+    "name":"Item Management",
+    "path":"folders/Item Management.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

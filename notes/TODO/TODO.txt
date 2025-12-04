@@ -89,4 +89,16 @@ DONE
 		room editor what is what. This may not be most optimized solution, but never too many instances of
 		objects on screen at any one time, so I can get away with it. Plus it will make my life easier. 
 				
+====================================================================================
+
+12/3/25:
+	
+	Saving rooms now works as intended. Rooms return to the last state they were in when the player
+	left. Thus, collectible items no longer appear after collection. This method works such that 
+	one-time occurences of any kind are possible. 
+	
+	TODO:
+		
+		Implement saving and loading the game entirely. Consult youtube for original save and load video.
+		This is closly tied to menus, so Title Menu and Pause Menu should be researched and implemented.
 	

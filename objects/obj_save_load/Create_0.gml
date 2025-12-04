@@ -1,39 +1,15 @@
-current_room_chapters_completed = 0;
+isLoadingGame = false;
 
-global.progressPerRoom_struct = {
-	_room_begin : {
-		chapters_completed : 0,
-		total_num_chapterers : 1
-		
-		
-		
-	},
-	_room_emerge : {
-		chapters_completed : 0,
-		total_num_chapterers : 1
-		
-		
-		
-	},
-	_room_forestsEdge : {
-		chapters_completed : 0,
-		total_num_chapterers : 1
-		
-		
-		
-	},
-	_room_oppressiveOutskirts : {
-		chapters_completed : 0,
-		total_num_chapterers : 1
-		
-		
-		
-	},
-	_room_aHome : {
-		chapters_completed : 0,
-		total_num_chapterers : 1
-		
-		
-		
-	},
+//global.numberOfGems = 0;
+
+global.gameData = {
+	item_inventory : pointer_null,
+	save_room : pointer_null,
 }
+
+global.roomData = {
+	data_room_begin : 0,
+	data_room_emerge : 0,
+}
+
+

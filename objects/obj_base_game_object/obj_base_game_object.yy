@@ -11,8 +11,8 @@
   "name":"obj_base_game_object",
   "overriddenProperties":[],
   "parent":{
-    "name":"Interactive Game Objects",
-    "path":"folders/Interactive Game Objects.yy",
+    "name":"Base Game Object",
+    "path":"folders/Base Game Object.yy",
   },
   "parentObjectId":null,
   "persistent":false,
