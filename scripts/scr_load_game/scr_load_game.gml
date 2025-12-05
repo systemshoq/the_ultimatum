@@ -1,5 +1,5 @@
 function scr_load_game(){
-	/*
+
 	var _fileName = "gameSaveData";
 	if (!file_exists(_fileName)) {exit;}
 	
@@ -10,24 +10,17 @@ function scr_load_game(){
 	var _loadArray = json_parse(_json);
 	
 	// set in-game data to newly loaded data
-	global.statsData = array_get(_loadArray, 0);
-	global.levelData = array_get(_loadArray, 1);
+	//global.statsData = array_get(_loadArray, 0);
+	global.gameData = array_get(_loadArray, 0);
 	
-	global.gems = global.statsData.gems;
-	global.item_inventory = global.statsData.item_inventory;
-	
+	global.item_inventory = global.gameData.item_inventory;
+	show_debug_message(global.gameData.save_room);
 	
 	
 	
 	// go to corrrect room
-	var _loadRoom = global.statsData.save_lastRoomVisited;
+	var _loadRoom = global.gameData.save_room;
 	room_goto(_loadRoom);
-	
-	
-	//if (instance_exists(obj_ace)) {instance_destroy(obj_ace);}
-	//instance_create_layer(global.statsData.save_lastPos_x, global.statsData.save_lastPos_y, "Instances", obj_ace);
-	obj_ace.x = global.statsData.save_lastEntranceUsed.x
-	obj_ace.y = global.statsData.save_lastEntranceUsed.y;
 	
 	
 	
@@ -37,6 +30,6 @@ function scr_load_game(){
 
 	
 	
-	obj_SaveLoad.isLoadingGame = false;
-	*/
+	//obj_SaveLoad.isLoadingGame = false;
+	
 }

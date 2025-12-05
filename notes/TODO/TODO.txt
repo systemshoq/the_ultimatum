@@ -101,4 +101,14 @@ DONE
 		
 		Implement saving and loading the game entirely. Consult youtube for original save and load video.
 		This is closly tied to menus, so Title Menu and Pause Menu should be researched and implemented.
+		
+====================================================================================
+
+12/4/25:
+
+	Saving and loading entire game works in a base form now.
+	
+	TODO:
+	
+		Start making the damn game
 	
