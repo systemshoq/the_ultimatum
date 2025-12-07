@@ -10,5 +10,6 @@ and keyboard_check_pressed(vk_enter) and canInteract) {
 	scr_create_textBox(_inst_NPC.text_id, _inst_NPC);
 	canInteract = false;
 	//global.playerState = PLAYER_STATE.TEXT_BOX;
+	
 }
 

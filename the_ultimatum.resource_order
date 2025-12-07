@@ -429,6 +429,8 @@
     {"name":"spr_cursor_back","order":9,"path":"sprites/spr_cursor_back/spr_cursor_back.yy",},
     {"name":"spr_cursor_pointer","order":8,"path":"sprites/spr_cursor_pointer/spr_cursor_pointer.yy",},
     {"name":"spr_entrance","order":1,"path":"sprites/spr_entrance/spr_entrance.yy",},
+    {"name":"spr_kahmji_disappear","order":1,"path":"sprites/spr_kahmji_disappear/spr_kahmji_disappear.yy",},
+    {"name":"spr_kahmji","order":2,"path":"sprites/spr_kahmji/spr_kahmji.yy",},
     {"name":"spr_key","order":2,"path":"sprites/spr_key/spr_key.yy",},
     {"name":"spr_player_default","order":7,"path":"sprites/spr_player_default/spr_player_default.yy",},
     {"name":"spr_stairs","order":1,"path":"sprites/spr_stairs/spr_stairs.yy",},

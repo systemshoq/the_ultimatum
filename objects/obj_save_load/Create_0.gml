@@ -1,5 +1,3 @@
-isLoadingGame = false;
-
 //global.numberOfGems = 0;
 
 global.gameData = {
@@ -12,4 +10,6 @@ global.roomData = {
 	data_room_emerge : 0,
 }
 
-
+global.storyProgress = {
+	
+}

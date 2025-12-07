@@ -27,9 +27,4 @@ function scr_load_game(){
 	// manually load room
 	scr_load_room();
 	
-
-	
-	
-	//obj_SaveLoad.isLoadingGame = false;
-	
 }

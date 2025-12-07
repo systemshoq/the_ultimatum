@@ -523,6 +523,8 @@
     {"id":{"name":"spr_entrance","path":"sprites/spr_entrance/spr_entrance.yy",},},
     {"id":{"name":"spr_gem_1","path":"sprites/spr_gem_1/spr_gem_1.yy",},},
     {"id":{"name":"spr_interactive_area","path":"sprites/spr_interactive_area/spr_interactive_area.yy",},},
+    {"id":{"name":"spr_kahmji_disappear","path":"sprites/spr_kahmji_disappear/spr_kahmji_disappear.yy",},},
+    {"id":{"name":"spr_kahmji","path":"sprites/spr_kahmji/spr_kahmji.yy",},},
     {"id":{"name":"spr_key","path":"sprites/spr_key/spr_key.yy",},},
     {"id":{"name":"spr_npc_default","path":"sprites/spr_npc_default/spr_npc_default.yy",},},
     {"id":{"name":"spr_player_default","path":"sprites/spr_player_default/spr_player_default.yy",},},
