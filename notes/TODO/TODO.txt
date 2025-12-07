@@ -111,4 +111,18 @@ DONE
 	TODO:
 	
 		Start making the damn game
+		
+=====================================================================================
+
+12/7/25:
+
+	Finished animations for Kahmji intro sequence.
+	
+	TODO:
+	
+		Utilize the preexisting NPC object to make Kahmji an NPC obj.
+		Assign the sprites for each animation and place them in some sort of struct so that they 
+		may be added and accessed by descriptive name. NPC obj should inherit things from base_game_obj.
+		Implement in such a way that player's interactions with NPC are handled in the player's current
+		navigation context script.
 	
