@@ -1,6 +1,5 @@
 event_inherited();
 
-canInteract = true;
 isGivingCutsceneDialogue = false;
 
 text_id = "";

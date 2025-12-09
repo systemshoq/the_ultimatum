@@ -1,1 +1,1 @@
-canInteract = true;
+can_accept_input = true;

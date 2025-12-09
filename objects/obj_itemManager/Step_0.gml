@@ -21,7 +21,7 @@ if (room == room_inventoryScreen) {
 	
 	// controls for changing inventory screens
 	switch (room) {
-		case room_inventoryScreen: 
+		case room_inventoryScreen:
 			// store number of options in equipable items
 			inventory_options_length = array_length(inventory_options[menu_level]);
 			break;

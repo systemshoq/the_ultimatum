@@ -64,6 +64,7 @@
     {"name":"Inventory Screen","order":8,"path":"folders/Rooms/Inventory Screen.yy",},
     {"name":"Sprites","order":2,"path":"folders/Rooms/Inventory Screen/Sprites.yy",},
     {"name":"Tile Sets","order":3,"path":"folders/Rooms/Inventory Screen/Tile Sets.yy",},
+    {"name":"Title Screen","order":9,"path":"folders/Rooms/Title Screen.yy",},
     {"name":"Save & Load System","order":28,"path":"folders/Save & Load System.yy",},
     {"name":"Load","order":2,"path":"folders/Save & Load System/Load.yy",},
     {"name":"Save","order":1,"path":"folders/Save & Load System/Save.yy",},
@@ -87,6 +88,7 @@
     {"name":"obj_itemManager","order":3,"path":"objects/obj_itemManager/obj_itemManager.yy",},
     {"name":"obj_Music_Manager","order":3,"path":"objects/obj_Music_Manager/obj_Music_Manager.yy",},
     {"name":"obj_npc_skip","order":1,"path":"objects/obj_npc_skip/obj_npc_skip.yy",},
+    {"name":"obj_titleMenu","order":1,"path":"objects/obj_titleMenu/obj_titleMenu.yy",},
     {"name":"obj_UI","order":1,"path":"objects/obj_UI/obj_UI.yy",},
     {"name":"room_a_home","order":2,"path":"rooms/room_a_home/room_a_home.yy",},
     {"name":"room_begin","order":3,"path":"rooms/room_begin/room_begin.yy",},
@@ -418,6 +420,7 @@
     {"name":"spr_kahmji","order":2,"path":"sprites/spr_kahmji/spr_kahmji.yy",},
     {"name":"spr_key","order":2,"path":"sprites/spr_key/spr_key.yy",},
     {"name":"spr_player_default","order":7,"path":"sprites/spr_player_default/spr_player_default.yy",},
+    {"name":"spr_titleMenu","order":2,"path":"sprites/spr_titleMenu/spr_titleMenu.yy",},
     {"name":"ts_area_jungles_edge","order":1,"path":"tilesets/ts_area_jungles_edge/ts_area_jungles_edge.yy",},
   ],
 }

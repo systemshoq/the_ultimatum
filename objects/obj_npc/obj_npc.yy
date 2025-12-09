@@ -14,7 +14,10 @@
     "name":"NPCs",
     "path":"folders/Base Game Object/Objects/NPCs.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_base_game_object",
+    "path":"objects/obj_base_game_object/obj_base_game_object.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
