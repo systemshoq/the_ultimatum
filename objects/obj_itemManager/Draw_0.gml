@@ -13,6 +13,7 @@ switch (room) {
 							draw_sprite(inventory_options[i, j].sprite, 0, 128 + 176 * inventory_options[i, j].currentMenuPosition, 224 + separationBetweenItems * inventory_options[i, j].currentMenuLevel);
 						}
 					}
+					show_debug_message(j);
 				} 
 			}
 			

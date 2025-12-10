@@ -14,17 +14,13 @@ function scr_load_game(){
 	global.gameData = array_get(_loadArray, 0);
 	
 	
-	show_debug_message(global.gameData.save_room);
-	
-	
-	
 	// go to corrrect room
 	
-	var _loadRoom = global.gameData.save_room;
+	var _loadRoom = asset_get_index(global.gameData.save_room);
 	room_goto(room_init);
 	room_goto(_loadRoom);
 	
-	//obj_itemManager.inventory_options = global.gameData.item_inventory;
+	obj_itemManager.inventory_options = global.gameData.item_inventory;
 	show_debug_message(obj_itemManager.inventory_options);
 	
 	// manually load room

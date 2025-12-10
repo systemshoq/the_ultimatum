@@ -1,7 +1,7 @@
 //global.numberOfGems = 0;
 
 global.gameData = {
-	item_inventory : pointer_null,
+	item_inventory : array_create(0),
 	save_room : pointer_null,
 }
 

@@ -18,36 +18,6 @@ if (room == room_inventoryScreen) {
 		room_goto(global.previous_room);
 		global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 	}
-	
-	// controls for changing inventory screens
-	switch (room) {
-		case room_inventoryScreen:
-			// store number of options in equipable items
-			inventory_options_length = array_length(inventory_options[menu_level]);
-			break;
-			
-			/*
-		case room_inventoryScreen_2: 
-			// store number of options in equipable items
-			options_length = array_length(option_collectible[menu_level]);
-			if (next_screen){
-				room_goto(room_inventoryScreen_3);
-			} else if (prev_screen) {
-				room_goto(room_inventoryScreen_1);
-			}
-			break;
-		case room_inventoryScreen_3: 
-			if (next_screen){
-				room_goto(room_inventoryScreen_1);
-			} else if (prev_screen) {
-				room_goto(room_inventoryScreen_2);
-			}
-			break;
-			*/
-		default: 
-			break;
-	}
-	
 
 	// NAVIGATE MENU 
 	position += right_key - left_key;
