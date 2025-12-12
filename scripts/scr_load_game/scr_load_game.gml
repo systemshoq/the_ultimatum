@@ -20,8 +20,8 @@ function scr_load_game(){
 	room_goto(room_init);
 	room_goto(_loadRoom);
 	
-	obj_itemManager.inventory_options = global.gameData.item_inventory;
-	show_debug_message(obj_itemManager.inventory_options);
+	global.inventory_options = global.gameData.item_inventory
+	show_debug_message(global.inventory_options);
 	
 	// manually load room
 	scr_load_room();

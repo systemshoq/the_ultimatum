@@ -2,7 +2,7 @@ depth = -9998;
 
 global.font_main = font_main;
 
-item_inventory = array_create(0);
+//item_inventory = array_create(0);
 
 itemDesc_x = 64; 
 itemDesc_y = 560;
@@ -124,23 +124,28 @@ separationBetweenItems = 28;
 
 
 // inventory items 
-inventory_options[0, 0] = pointer_null;
-inventory_options[0, 1] = pointer_null;
-inventory_options[0, 2] = pointer_null;
-inventory_options[0, 3] = pointer_null;
-inventory_options[0, 4] = pointer_null;
-inventory_options[1, 0] = pointer_null;
-inventory_options[1, 1] = pointer_null;
-inventory_options[1, 2] = pointer_null;
-inventory_options[1, 3] = pointer_null;
-inventory_options[1, 4] = pointer_null;
-inventory_options[2, 0] = pointer_null;
-inventory_options[2, 1] = pointer_null;
-inventory_options[2, 2] = pointer_null;
-inventory_options[2, 3] = pointer_null;
-inventory_options[2, 4] = pointer_null;
 
-inventory_options_length = 0;
+
+	global.inventory_options[0, 0] = undefined;
+	global.inventory_options[0, 1] = undefined;
+	global.inventory_options[0, 2] = undefined;
+	global.inventory_options[0, 3] = undefined;
+	global.inventory_options[0, 4] = undefined;
+	global.inventory_options[1, 0] = undefined;
+	global.inventory_options[1, 1] = undefined;
+	global.inventory_options[1, 2] = undefined;
+	global.inventory_options[1, 3] = undefined;
+	global.inventory_options[1, 4] = undefined;
+	global.inventory_options[2, 0] = undefined;
+	global.inventory_options[2, 1] = undefined;
+	global.inventory_options[2, 2] = undefined;
+	global.inventory_options[2, 3] = undefined;
+	global.inventory_options[2, 4] = undefined;
+
+
+
+
+global.inventory_options_length = 0;
 
 
 

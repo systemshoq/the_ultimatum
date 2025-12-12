@@ -125,4 +125,31 @@ DONE
 		may be added and accessed by descriptive name. NPC obj should inherit things from base_game_obj.
 		Implement in such a way that player's interactions with NPC are handled in the player's current
 		navigation context script.
+
+	&&&&&&  
+
+		Need to move the inventory into some sort of global variable that the 
+		obj_itemManager then accesses. See if this fixes the issue with saving
+		and subsequently loading the inventory.
+		
+		DONE
+
+=======================================================================================
+
+12/11/25:
+
+	Inventory saves, but still acts strange. Does not get rid of both items (keeps key in inventory)
+	if loading but never having saved. To remedy, now working on Save Room to centralize the acts of
+	saving and loading. If starting the game new, no option to load in the save room. 
 	
+	TODO:
+	
+		Start from scratch, with no save files. Not sure where this code lives, I think it may be 
+		in the main/title menu code, where it searches for a specific file name. There will be 3 files/options
+		when starting the game. Each option will be tied to the save file names. Upon starting new game,
+		start as normal. When saving game in save room, display option to save > then select which file to save >
+		then affirm choice > actually save game > give confirmation that save was completed successfully >
+		give control back to player navigating world.
+		
+		I imagine the options menu for the save room be displayed on some kind of large old book, with a glowing
+		candle beside it, and particularly inviting music playing

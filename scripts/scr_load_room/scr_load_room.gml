@@ -10,6 +10,21 @@ function scr_load_room(){
 				break;
 			case room_emerge:
 				_roomStruct = global.roomData.data_room_emerge;
+				break;
+			case room_forests_edge:
+				_roomStruct = global.roomData.data_room_forests_edge;
+				break;
+			case room_forests_edge_save:
+				_roomStruct = global.roomData.data_room_forests_edge_save;
+				break;
+			case room_oppressive_outskirts:
+				_roomStruct = global.roomData.data_room_oppressive_outskirts;
+				break;
+			case room_a_home:
+				_roomStruct = global.roomData.data_room_a_home;
+				break;
+			default:
+				break;
 		}
 		
 		// Exit if _roomStruct is not a struct

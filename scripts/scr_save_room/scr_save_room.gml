@@ -48,6 +48,17 @@ function scr_save_room(){
 			case room_emerge:
 				global.roomData.data_room_emerge = _roomStruct;
 				break;
+			case room_forests_edge:
+				global.roomData.data_room_forests_edge = _roomStruct;
+				break;
+			case room_forests_edge_save:
+				global.roomData.data_room_forests_edge_save = _roomStruct;
+				break;
+			case room_oppressive_outskirts:
+				global.roomData.data_room_oppressive_outskirts = _roomStruct;
+				break;
+			case room_a_home:
+				global.roomData.data_room_a_home = _roomStruct;
 		}
 		
 

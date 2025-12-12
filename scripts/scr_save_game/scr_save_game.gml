@@ -5,7 +5,8 @@ function scr_save_game(){
 	scr_save_room();
 	
 	// save player stats
-	global.gameData.item_inventory = obj_itemManager.inventory_options;
+	show_debug_message(global.inventory_options);
+	global.gameData.item_inventory = global.inventory_options;
 	global.gameData.save_room = room_get_name(room);
 	array_push(_saveDataArray, global.gameData);
 	//array_push(_saveDataArray, global.levelData);

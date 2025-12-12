@@ -1,10 +1,10 @@
 function scr_itemAdd(_item, _type){
 			switch (_type) {
 			case ITEM_TYPE.COLLECTIBLE:
-				obj_itemManager.inventory_options_length++;
+				global.inventory_options_length++;
 			
 				// adds actual item to inventory
-				array_push(obj_itemManager.item_inventory, _item);
+				//array_push(global.inventory_options, _item);
 				// array_push(obj_itemManager.inventory, _item);
 				
 				
@@ -14,11 +14,11 @@ function scr_itemAdd(_item, _type){
 					for (var j = 0; j <= 4; j++) {
 						
 						
-						if (obj_itemManager.inventory_options[i, j] == pointer_null 
+						if (global.inventory_options[i, j] == undefined 
 						and _itemPlacedInOptions == false) {
-							obj_itemManager.inventory_options[i, j] = _item;
-							obj_itemManager.inventory_options[i, j].currentMenuLevel = i;
-							obj_itemManager.inventory_options[i, j].currentMenuPosition = j;
+							global.inventory_options[i, j] = _item;
+							global.inventory_options[i, j].currentMenuLevel = i;
+							global.inventory_options[i, j].currentMenuPosition = j;
 							
 							_itemPlacedInOptions = true;
 						}

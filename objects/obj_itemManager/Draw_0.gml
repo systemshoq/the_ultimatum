@@ -5,20 +5,19 @@ switch (room) {
 		
 			for (var i = 0; i <= 2; i++) {
 				for (var j = 0; j <= 4; j++) {
-					if (inventory_options[i, j] != pointer_null) {
+					if (global.inventory_options[i, j] != pointer_null and global.inventory_options[i, j] != undefined) {
 						if ( j == 0 and i == 0) {
-							draw_sprite(inventory_options[i, j].sprite, 0, 128 + 176 * inventory_options[i, j].currentMenuPosition, 224 + 144 * inventory_options[i, j].currentMenuLevel);
+							draw_sprite(global.inventory_options[i, j].sprite, 0, 128 + 176 * global.inventory_options[i, j].currentMenuPosition, 224 + 144 * global.inventory_options[i, j].currentMenuLevel);
 						//draw everything else in the row
 						} else  {
-							draw_sprite(inventory_options[i, j].sprite, 0, 128 + 176 * inventory_options[i, j].currentMenuPosition, 224 + separationBetweenItems * inventory_options[i, j].currentMenuLevel);
+							draw_sprite(global.inventory_options[i, j].sprite, 0, 128 + 176 * global.inventory_options[i, j].currentMenuPosition, 224 + separationBetweenItems * global.inventory_options[i, j].currentMenuLevel);
 						}
 					}
-					show_debug_message(j);
 				} 
 			}
 			
 			// draw underline cursor
-			//draw_sprite(spr_currentItemHighlight, image_index, 128 + (176 * position), 224 + (144 * menu_level));
+			draw_sprite(spr_currentItemHighlight, image_index, 128 + (176 * position), 224 + (144 * menu_level));
 
 			
 			
@@ -31,9 +30,9 @@ switch (room) {
 	
 			// draw text for individual item description display
 			
-			if (inventory_options_length != 0) {
-				if (inventory_options[menu_level, position] != pointer_null and inventory_options[menu_level, position].equipped == false) {
-					draw_text(itemDesc_x, itemDesc_y, inventory_options[menu_level, position].description);
+			if (global.inventory_options_length != 0) {
+				if (global.inventory_options[menu_level, position] != pointer_null and global.inventory_options[menu_level, position] != undefined and global.inventory_options[menu_level, position].equipped == false) {
+					draw_text(itemDesc_x, itemDesc_y, global.inventory_options[menu_level, position].description);
 				}
 			}
 			break;
