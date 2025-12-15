@@ -1,4 +1,4 @@
-function scr_save_game(){
+function scr_save_game(fileName){
 	var _saveDataArray = array_create(0);
 	
 	// save current room 
@@ -12,7 +12,7 @@ function scr_save_game(){
 	//array_push(_saveDataArray, global.levelData);
 	
 	// save game
-	var _fileName = "gameSaveData";
+	var _fileName = fileName;
 	var _json = json_stringify(_saveDataArray);
 	var _buffer = buffer_create(string_byte_length(_json) + 1, buffer_fixed, 1);
 	

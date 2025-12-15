@@ -153,3 +153,9 @@ DONE
 		
 		I imagine the options menu for the save room be displayed on some kind of large old book, with a glowing
 		candle beside it, and particularly inviting music playing
+		
+		12/14/25:
+	
+			Working on animation that plays via obj_animatedBackground after the obj_saveMenu instance is destroyed.
+			After finishing the animation, the player will be sent back to the previous room, maybe informed by a broadcast
+			message.

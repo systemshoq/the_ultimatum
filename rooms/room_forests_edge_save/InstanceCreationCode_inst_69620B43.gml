@@ -1,0 +1,1 @@
+sprite_index = spr_area_forests_edge_save;

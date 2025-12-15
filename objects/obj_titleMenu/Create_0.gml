@@ -1,8 +1,8 @@
-width = 64;
-height = 104;
+width = 516;
+height = 416;
 
-option_border = 6;
-option_space = 16;
+option_border = 32;
+option_space = 64;
 
 position = 0;
 
