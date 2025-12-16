@@ -24,18 +24,24 @@ if (select_key) {
 		case 0:
 			switch (position) {
 				case 0: 
-					//global.story_progress = STORY_CHAPTER._0_1_INTRO_DREAM; 
-					// turn this back on ---->global.currentChapterProgress_struct.currentNeedsMet++;
-					menu_level = 2;
+					menu_level = 1;
 					break;
-				case 1: menu_level = 1; break;
-				case 2: game_end(); break;
+				case 1: 
+					menu_level = 1; 
+					break;
+				case 2: 
+					game_end(); 
+					break;
+				default:
+					break;
 			} break;
 		
 		case 1:
 			switch (position) {
-				case 0: break;
-				case 1: break;
+				case 0: 
+					break;
+				case 1: 
+					break;
 				case 2: break;
 				case 3: menu_level = 0; break;
 			} break;

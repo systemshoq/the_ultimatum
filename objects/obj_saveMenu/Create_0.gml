@@ -16,7 +16,6 @@ option[0, 0] = "Save Game";
 option[0, 1] = "Return";
 
 
-// settings menu
 option[1, 0] = "file 1";
 option[1, 1] = "file 2";
 option[1, 2] = "file 3";

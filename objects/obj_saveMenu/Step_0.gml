@@ -63,15 +63,6 @@ if (select_key) {
 					menu_level = 1; 
 					break;
 			} break;
-		case 3:
-			switch (position) {
-				case 0: 
-					global.screenState = SCREEN_STATE.STATIONARY;
-					room_goto_next();// global.currentChapterProgress_struct.currentNeedsMet++;
-				case 1: break;
-				case 2: break;
-				case 3: menu_level = 2; break;
-			} break;
 		default: 
 			break;
 	}

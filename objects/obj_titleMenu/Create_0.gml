@@ -11,11 +11,10 @@ option[0, 0] = "Start Game";
 option[0, 1] = "Settings";
 option[0, 2] = "Quit Game";
 
-
-// settings menu
-option[1, 0] = "BIG OL OPTION";
-option[1, 1] = "Adv. Settings";
-option[1, 2] = "Retard Settings";
+// file select
+option[1, 0] = "file 1";
+option[1, 1] = "file 2";
+option[1, 2] = "file 3";
 option[1, 3] = "Back";
 
 

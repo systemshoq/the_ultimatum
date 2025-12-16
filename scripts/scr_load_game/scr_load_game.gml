@@ -1,6 +1,6 @@
-function scr_load_game(){
+function scr_load_game(file_to_load){
 
-	var _fileName = "gameSaveData";
+	var _fileName = file_to_load;
 	if (!file_exists(_fileName)) {exit;}
 	
 	// load previously saved data

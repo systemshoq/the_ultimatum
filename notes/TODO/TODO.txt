@@ -159,3 +159,12 @@ DONE
 			Working on animation that plays via obj_animatedBackground after the obj_saveMenu instance is destroyed.
 			After finishing the animation, the player will be sent back to the previous room, maybe informed by a broadcast
 			message.
+			
+			
+		12/15/25:
+			
+			Creating transition when transitioning from save room animation end to entrance back to 
+			previous room, and also from file selection on boot to room in save data (or start room
+			if new game). Look to ace.SR OG for fading in and out of black is used. I imagine in and out
+			of black at new game, like character is blinking while waking up. And I imagine in and out
+			of white when doing the save room transitions and also when loading save file at game boot.
