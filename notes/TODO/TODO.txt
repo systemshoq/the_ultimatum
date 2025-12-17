@@ -168,3 +168,19 @@ DONE
 			if new game). Look to ace.SR OG for fading in and out of black is used. I imagine in and out
 			of black at new game, like character is blinking while waking up. And I imagine in and out
 			of white when doing the save room transitions and also when loading save file at game boot.
+			
+==========================================================================================================
+
+12/17/25:
+	
+	Dropping save/load game for now. Too many moving and changing parts to justify finishing the system
+	now, as it will have to change continuously. Starting with very start of game. Kahmji exists as an object
+	that behaves in certain ways depending on current game progress stage and according to player 
+	input (hover / click). 
+		
+		TODO:
+			Need to save obj_kahmji either on it's own or as an npc parent object. Either way,
+			need to save and load this npc object when leaving / entering rooms. That way, the last state
+			of the obj_kahmji will be preserved. Then perhaps as the game progress stages are achieved,
+			the obj_kahmji could just be a persistent object that monitors rooms and current stage number
+			and creates / saves / destroys instance in a particular place and time accordingly.

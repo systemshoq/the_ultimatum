@@ -29,10 +29,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_skip_down",
-    "path":"sprites/spr_skip_down/spr_skip_down.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":false,
 }

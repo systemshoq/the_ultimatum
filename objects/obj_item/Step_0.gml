@@ -1,3 +1,7 @@
+if (current_item.acquired) {
+	instance_destroy(id);
+}
+
 if (!item_sprite_set) {
 	sprite_index = current_item.sprite;
 }

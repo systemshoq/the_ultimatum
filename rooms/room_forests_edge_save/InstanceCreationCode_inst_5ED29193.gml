@@ -1,0 +1,1 @@
+scr_set_target_room(room_forests_edge);

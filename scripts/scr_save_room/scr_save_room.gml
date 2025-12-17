@@ -27,7 +27,7 @@ function scr_save_room(){
 		//items to pick up
 		for (var i = 0; i < _itemNum; i++) {
 			var _inst = instance_find(obj_item, i);
-
+	
 			_roomStruct.itemData[i] = {
 				x : _inst.x,
 				y : _inst.y,

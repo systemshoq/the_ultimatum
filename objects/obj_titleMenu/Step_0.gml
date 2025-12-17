@@ -34,23 +34,39 @@ if (select_key) {
 					break;
 				default:
 					break;
-			} break;
+			} 
+			break;
 		
 		case 1:
 			switch (position) {
 				case 0: 
+					room_goto_next();
+					break;
+				case 1: 
+					room_goto_next();
+					break;
+				case 2: 
+					room_goto_next();
+					break;
+				case 3: 
+					menu_level = 0; 
+					break;
+				default: 
+					break;
+			} 
+			break;
+		case 2:
+			switch (position) {
+				case 0: 
+					menu_level = 3;
 					break;
 				case 1: 
 					break;
-				case 2: break;
-				case 3: menu_level = 0; break;
-			} break;
-		case 2:
-			switch (position) {
-				case 0: menu_level = 3;
-				case 1: break;
-				case 2: menu_level = 0; break;
-			} break;
+				case 2: 
+					menu_level = 0; 
+					break;
+			} 
+			break;
 		case 3:
 			switch (position) {
 				case 0: 
@@ -59,7 +75,10 @@ if (select_key) {
 				case 1: break;
 				case 2: break;
 				case 3: menu_level = 2; break;
-			} break;
+			} 
+			break;
+		default:
+			break;
 	}
 	
 	if _startMenuLevel != menu_level {position = 0};

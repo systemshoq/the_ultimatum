@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Entrance Object",
-    "path":"folders/Rooms/Entrance Object.yy",
+    "path":"folders/Base Game Object/Objects/Entrance Object.yy",
   },
   "parentObjectId":{
     "name":"obj_base_game_object",

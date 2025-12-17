@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"Entrance Object",
-    "path":"folders/Rooms/Entrance Object.yy",
+    "path":"folders/Base Game Object/Objects/Entrance Object.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

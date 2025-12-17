@@ -10,10 +10,11 @@ enum SCREEN_STATE {
 
 strength_base = 10;
 health_base = 10;
+depth = -9999
 
 // init custom cursor
 window_set_cursor(cr_none);
-//cursor_sprite = spr_cursor_pointer;
+cursor_sprite = spr_cursor_pointer;
 
 // conditionals
 can_accept_input = true;
