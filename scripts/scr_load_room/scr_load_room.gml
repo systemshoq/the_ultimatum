@@ -38,4 +38,18 @@ function scr_load_room(){
 			_inst.current_item = _roomStruct.itemData[i].current_item;
 		}
 		
+		
+		// NPCs
+		if (instance_exists(obj_npc)) {instance_destroy(obj_npc);}
+		for (var i = 0; i < _roomStruct.npcNum; i++) {
+			var _inst = instance_create_layer(_roomStruct.npcData[i].x, _roomStruct.npcData[i].y, "Instances", obj_npc); 
+			_inst.text_id = _roomStruct.npcData[i].text_id;
+			_inst.x = _roomStruct.npcData[i].x;
+			_inst.y = _roomStruct.npcData[i].y;
+			_inst.sprite_index = _roomStruct.npcData[i].sprite_index;
+			_inst.image_speed = _roomStruct.npcData[i].image_speed;
+			_inst.image_index = _roomStruct.npcData[i].image_index;
+			_inst.current_local_stage_num = _roomStruct.npcData[i].current_stage_num
+		}
+		
 }

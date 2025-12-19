@@ -2,6 +2,7 @@
   "FolderOrderSettings":[
     {"name":"Base Game Object","order":29,"path":"folders/Base Game Object.yy",},
     {"name":"Entrance Object","order":3,"path":"folders/Base Game Object/Objects/Entrance Object.yy",},
+    {"name":"Scripts","order":4,"path":"folders/Base Game Object/Objects/NPCs/Scripts.yy",},
     {"name":"Sprites","order":2,"path":"folders/Base Game Object/Objects/NPCs/Sprites.yy",},
     {"name":"Kahmji","order":2,"path":"folders/Base Game Object/Objects/NPCs/Sprites/Kahmji.yy",},
     {"name":"Screen Transitions","order":2,"path":"folders/Base Game Object/Objects/Screen Transitions.yy",},
@@ -93,7 +94,6 @@
     {"name":"obj_itemManager","order":3,"path":"objects/obj_itemManager/obj_itemManager.yy",},
     {"name":"obj_kahmji","order":3,"path":"objects/obj_kahmji/obj_kahmji.yy",},
     {"name":"obj_Music_Manager","order":3,"path":"objects/obj_Music_Manager/obj_Music_Manager.yy",},
-    {"name":"obj_npc_skip","order":1,"path":"objects/obj_npc_skip/obj_npc_skip.yy",},
     {"name":"obj_saveMenu","order":3,"path":"objects/obj_saveMenu/obj_saveMenu.yy",},
     {"name":"obj_titleMenu","order":1,"path":"objects/obj_titleMenu/obj_titleMenu.yy",},
     {"name":"obj_UI","order":1,"path":"objects/obj_UI/obj_UI.yy",},

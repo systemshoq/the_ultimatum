@@ -3,12 +3,15 @@ function scr_save_room(){
 		//get individual count for each obj that needs to be saved
 		var _playerNum = instance_number(obj_player);
 		var _itemNum = instance_number(obj_item);
+		var _npcNum = instance_number(obj_npc);
 		
 		var _roomStruct = {
 			playerNum : _playerNum,
 			playerData : array_create(_playerNum),
 			itemNum : _itemNum,
 			itemData : array_create(_itemNum),
+			npcNum : _npcNum,
+			npcData : array_create(_npcNum),
 		}
 		
 		//get the data from the objects to be saved
@@ -32,6 +35,25 @@ function scr_save_room(){
 				x : _inst.x,
 				y : _inst.y,
 				current_item : _inst.current_item,
+			}
+			
+			//_roomStruct.itemsData[i].lastAlarmTime = _inst.alarm[ _roomStruct.itemsData[i].lastAlarmStage ];
+			
+		}
+		
+		
+		//NPCs 
+		for (var i = 0; i < _npcNum; i++) {
+			var _inst = instance_find(obj_npc, i);
+	
+			_roomStruct.npcData[i] = {
+				text_id : _inst.text_id,
+				x : _inst.x,
+				y : _inst.y,
+				sprite_index : _inst.sprite_index,
+				image_speed : _inst.image_speed,
+				image_index : _inst.image_index,
+				current_stage_num : _inst.current_local_stage_num,
 			}
 			
 			//_roomStruct.itemsData[i].lastAlarmTime = _inst.alarm[ _roomStruct.itemsData[i].lastAlarmStage ];

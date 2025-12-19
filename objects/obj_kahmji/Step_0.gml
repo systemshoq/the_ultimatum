@@ -17,13 +17,18 @@ switch (current_local_stage_num) {
 		if (obj_player.can_accept_input and position_meeting(mouse_x, mouse_y, id)) {
 			if (mouse_check_button_pressed(mb_left) and can_accept_input and is_unlocked) { 
 				sprite_index = spr_kahmji_disappear;
+				animation_still_playing = true;
 				can_accept_input = false;
 			}
 		} 
-		if (scr_animation_end()) {
+		if (image_index >= 21 and animation_still_playing) {
+			image_speed = 0;
+			animation_still_playing = false;
+		}
+		/*if (scr_animation_end()) {
 			image_speed = 0;	
 		
-		}
+		}*/
 		break;
 	default:
 		break;

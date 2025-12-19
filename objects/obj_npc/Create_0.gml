@@ -2,6 +2,7 @@ event_inherited();
 
 isGivingCutsceneDialogue = false;
 
-text_id = "";
+current_local_stage_num = undefined;
+animation_still_playing = false;
 
-add_component(scr_component_collision());
+text_id = "";
