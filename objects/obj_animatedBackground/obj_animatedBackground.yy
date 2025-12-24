@@ -9,8 +9,8 @@
   "name":"obj_animatedBackground",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Base Game Object/Objects.yy",
+    "name":"Animated Background Sprites",
+    "path":"folders/Base Game Object/Objects/Animated Background Sprites.yy",
   },
   "parentObjectId":null,
   "persistent":false,

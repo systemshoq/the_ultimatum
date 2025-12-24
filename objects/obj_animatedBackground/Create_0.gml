@@ -1,2 +1,2 @@
 sprite_index = noone;
-image_speed = 0;
+local_image_speed = 0;

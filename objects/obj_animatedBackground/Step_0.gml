@@ -1,5 +1,5 @@
 if (instance_exists(obj_saveMenu)) {
 	/* do nothing */
 } else {
-	image_speed = 10;
+	image_speed = local_image_speed;
 }
