@@ -1,2 +1,3 @@
 sprite_index = spr_distant_flying_birds;
-local_image_speed = image_speed;
+image_index = 0;
+base_speed = 0.45;

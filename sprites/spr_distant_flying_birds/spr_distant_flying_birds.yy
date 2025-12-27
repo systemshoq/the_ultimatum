@@ -2,23 +2,30 @@
   "$GMSprite":"v2",
   "%Name":"spr_distant_flying_birds",
   "bboxMode":0,
-  "bbox_bottom":52,
-  "bbox_left":916,
-  "bbox_right":969,
-  "bbox_top":38,
+  "bbox_bottom":5,
+  "bbox_left":2,
+  "bbox_right":14,
+  "bbox_top":1,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"1ae2e775-4db0-4c48-bee1-b49eaba5b7e3","name":"1ae2e775-4db0-4c48-bee1-b49eaba5b7e3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"781c4c04-bcdc-4832-b6f0-ea12555dcf70","name":"781c4c04-bcdc-4832-b6f0-ea12555dcf70","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"4a61dbe6-c697-47f5-87d8-75b3e94d0ccb","name":"4a61dbe6-c697-47f5-87d8-75b3e94d0ccb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6561b2ca-e5f2-4de0-9b52-fbdb09d87a1f","name":"6561b2ca-e5f2-4de0-9b52-fbdb09d87a1f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"086cf913-54e2-415e-a482-ea5a5df8049c","name":"086cf913-54e2-415e-a482-ea5a5df8049c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ffdbff10-99bc-4b1d-a9a9-dbddccc8c756","name":"ffdbff10-99bc-4b1d-a9a9-dbddccc8c756","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"aeb74e10-6cf2-4370-84b9-1d445b48549d","name":"aeb74e10-6cf2-4370-84b9-1d445b48549d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"30c88576-5930-4e0c-83a7-17e2d874d8f6","name":"30c88576-5930-4e0c-83a7-17e2d874d8f6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5f4b6d29-7998-4e6d-8b51-0e8315a290c9","name":"5f4b6d29-7998-4e6d-8b51-0e8315a290c9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8887f44a-d9cc-4eba-900c-1de21f963ee6","name":"8887f44a-d9cc-4eba-900c-1de21f963ee6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"03908686-4d05-40bd-a3a6-aef4fac5f845","name":"03908686-4d05-40bd-a3a6-aef4fac5f845","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cd6feeb8-38ab-43e8-9d84-5edb8dee6d3e","name":"cd6feeb8-38ab-43e8-9d84-5edb8dee6d3e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"b77845de-dd95-44b7-adbb-a38654e170c4","name":"b77845de-dd95-44b7-adbb-a38654e170c4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":768,
+  "height":8,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"5118fe29-29c0-41b5-a349-966b2454ee3f","blendMode":0,"displayName":"default","isLocked":false,"name":"5118fe29-29c0-41b5-a349-966b2454ee3f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -51,7 +58,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":3.0,
+    "length":10.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -61,7 +68,7 @@
     },
     "name":"spr_distant_flying_birds",
     "playback":1,
-    "playbackSpeed":30.0,
+    "playbackSpeed":6.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",
@@ -71,14 +78,35 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1ae2e775-4db0-4c48-bee1-b49eaba5b7e3","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"7dcce1aa-f99a-43ad-970a-ab26948d911b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6561b2ca-e5f2-4de0-9b52-fbdb09d87a1f","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e3f3bc87-3380-458c-94a7-91b21b9b42aa","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"781c4c04-bcdc-4832-b6f0-ea12555dcf70","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"109815fb-32f5-456f-b31a-e0a364d23abb","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"086cf913-54e2-415e-a482-ea5a5df8049c","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"bc366cb1-7a0d-496f-84b5-c7eae80c1310","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4a61dbe6-c697-47f5-87d8-75b3e94d0ccb","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"8770e23e-f58a-4915-b104-b7acdb70dc9c","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ffdbff10-99bc-4b1d-a9a9-dbddccc8c756","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5a23588c-55b7-4b42-a140-95c9e06ab9a9","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"aeb74e10-6cf2-4370-84b9-1d445b48549d","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ee89748b-8007-417b-8f90-8ec03c3f8a44","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"30c88576-5930-4e0c-83a7-17e2d874d8f6","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"94d086f8-c2e6-45ad-97e0-1858ffaedb30","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5f4b6d29-7998-4e6d-8b51-0e8315a290c9","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"93a87bd1-e226-45b4-b3ca-ac58f8c7a220","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8887f44a-d9cc-4eba-900c-1de21f963ee6","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"cb7a21b5-7670-4849-a354-f7423c46c2c3","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"03908686-4d05-40bd-a3a6-aef4fac5f845","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b17a9f1e-424f-4c7a-a214-7eff5ef23468","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cd6feeb8-38ab-43e8-9d84-5edb8dee6d3e","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"06cb1a8e-9ab1-4daa-a50a-41e7e3a357a2","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b77845de-dd95-44b7-adbb-a38654e170c4","path":"sprites/spr_distant_flying_birds/spr_distant_flying_birds.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0a84c315-ac0e-49d7-8233-eba3818f8fc4","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -94,5 +122,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":1024,
+  "width":18,
 }

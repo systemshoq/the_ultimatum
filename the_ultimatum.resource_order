@@ -58,6 +58,7 @@
     {"name":"1. Begin","order":2,"path":"folders/Rooms/1. Begin.yy",},
     {"name":"Tile Sets","order":1,"path":"folders/Rooms/1. Begin/Tile Sets.yy",},
     {"name":"1.1 Hanging Note","order":11,"path":"folders/Rooms/1.1 Hanging Note.yy",},
+    {"name":"Tile Sets","order":2,"path":"folders/Rooms/1.1 Hanging Note/Tile Sets.yy",},
     {"name":"Sprites","order":1,"path":"folders/Rooms/1.1 Hanging Note/Sprites.yy",},
     {"name":"2. Emerge","order":3,"path":"folders/Rooms/2. Emerge.yy",},
     {"name":"Sprites","order":1,"path":"folders/Rooms/2. Emerge/Sprites.yy",},

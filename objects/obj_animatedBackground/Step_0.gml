@@ -1,5 +1,8 @@
-if (instance_exists(obj_saveMenu)) {
-	/* do nothing */
-} else {
-	image_speed = local_image_speed;
+switch (sprite_index) {
+	case spr_distant_flying_birds:
+		x -= base_speed;
+		break;
+	
+	default: 
+		break;
 }
