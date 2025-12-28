@@ -8,6 +8,9 @@ if (room == room_init) {
 
 switch (room) {
 	case room_begin:
+		// this reverts the player back to visible if the player is coming from the hanging note room
+		obj_player.visible = true;	
+	
 		// first, check condition for first time experience per room
 		if (story_progress == 10) {
 			scr_create_textBox("begin_return", noone);
@@ -15,6 +18,11 @@ switch (room) {
 		}
 		
 		break;
+		
+	case room_hanging_note:
+		obj_player.visible = false;
+		break;
+	
 	default:
 		break;
 }

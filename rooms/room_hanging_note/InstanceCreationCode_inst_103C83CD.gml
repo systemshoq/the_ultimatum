@@ -1,0 +1,1 @@
+current_item = obj_itemManager.item_list.key;

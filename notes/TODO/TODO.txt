@@ -200,3 +200,23 @@ DONE
 			Get a grip on current state of 'Current Stage Number' variables in all their forms (there is a 
 			global version floating aronud in there. Decide what stays and what goes with respect to
 			keeping track of this data)
+			
+			
+=============================================================================================================
+
+12/27/25:
+
+	Finished more art for Beginning room. 
+	
+		TODO:
+			Door leading from Beginning room is locked when the game starts. In order to open it, the house key
+			needs to be collected and subsequently equipped. In order to accomplish this, need to do the following:
+				1. Rework the controls for the inventory such that the player can select items via mouse click. This
+				will replace the mouse pointer icon with an image of the item in question. 
+				2. When the item is equipped, the entrance object in question needs to, when clicked, check that the 
+				correct key is equipped and then the door will open (the background sprite will change to reflect this)
+				and then the Entrance object will be unlocked, and the player can enter.
+				
+			Need to decide if the key in question will disappear after use, or remain in the inventory.
+			Not sure yet, but presently I like the idea of it staying in the inventory as a bit of a reminder of past
+			experiences in the game.

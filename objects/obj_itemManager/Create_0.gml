@@ -39,7 +39,7 @@ item_list = {
 	key : new create_item(
 		"Gold Key",
 		"It's gotta open something crazy important",
-		spr_key,
+		spr_house_key,
 		false,
 		5,
 		0,
