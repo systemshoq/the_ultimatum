@@ -239,5 +239,6 @@ DONE
 	TODO:
 		while the behavior is as expected, the way things are coded are difficult to follow and really only works for this one case.
 		Need to rework how clicks are handled when items are equipped. Needs to be more generic, a more elegant solution
-		so as to accomodate all other scenarios. 
-	equipped item. 
+		so as to accomodate all other scenarios. Also need to reset the cursor sprite after a single click with an equipped item.
+		It currently stays on the item sprite.
+	
