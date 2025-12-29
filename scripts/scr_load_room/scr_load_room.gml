@@ -1,5 +1,3 @@
-// Script assets have changed for v2.3.0 see
-// https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
 function scr_load_room(){
 	var _roomStruct = 0;
 		
@@ -27,8 +25,26 @@ function scr_load_room(){
 				break;
 		}
 		
+		
 		// Exit if _roomStruct is not a struct
 		if (!is_struct(_roomStruct)) {exit;}
+		
+		// Set Tile Map
+		var _tileMap = layer_tilemap_get_id("background_tiles");
+		if (_tileMap != -1) {
+			tilemap_tileset(_tileMap, _roomStruct.currentTileSet);
+		}
+		
+		// ENTRANCES
+		if (instance_exists(obj_entrance)) {instance_destroy(obj_entrance);}
+		for (var i = 0; i < _roomStruct.entranceNum; i++) {
+			var _inst = instance_create_layer(_roomStruct.entranceData[i].x, _roomStruct.entranceData[i].y, "Instances", obj_entrance); 
+			_inst.image_xscale = _roomStruct.entranceData[i].image_xscale;
+			_inst.image_yscale = _roomStruct.entranceData[i].image_yscale;
+			_inst.init_unlock = _roomStruct.entranceData[i].init_unlock;
+			_inst.door_is_locked = _roomStruct.entranceData[i].door_is_locked;
+			_inst.target_room = _roomStruct.entranceData[i].target_room;
+		}
 		
 		
 		// ITEMS TO PICK UP

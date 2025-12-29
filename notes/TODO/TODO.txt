@@ -213,6 +213,11 @@ DONE
 			needs to be collected and subsequently equipped. In order to accomplish this, need to do the following:
 				1. Rework the controls for the inventory such that the player can select items via mouse click. This
 				will replace the mouse pointer icon with an image of the item in question. 
+				
+				***** Maybe create new object for items as they exist in the inventory, so as to not
+				complicate the use of obj_item. Create new object and that will be drawn in the inventory,
+				and all interaction code will be in that object. 
+				
 				2. When the item is equipped, the entrance object in question needs to, when clicked, check that the 
 				correct key is equipped and then the door will open (the background sprite will change to reflect this)
 				and then the Entrance object will be unlocked, and the player can enter.
@@ -220,3 +225,19 @@ DONE
 			Need to decide if the key in question will disappear after use, or remain in the inventory.
 			Not sure yet, but presently I like the idea of it staying in the inventory as a bit of a reminder of past
 			experiences in the game.
+			
+=============================================================================================================
+
+12/28/25:
+	
+	Can currently select an item with mouse when in inventory. Upon selection, inventory closes and cursor sprite is set to item sprite.
+	In the player input script when navigating the world, and when the player has an item equipped with the aforementioned steps, 
+	the player's click location is tracked and then a switch statement returns the code specific to the object that is clicked with the.
+	Since the object is an entrance, the door is unlocked with the key. Currently, the behavior works and the door is unlocked, and that
+	unlocked and open state is saved and loaded upon leaving and re entering the room. 
+	
+	TODO:
+		while the behavior is as expected, the way things are coded are difficult to follow and really only works for this one case.
+		Need to rework how clicks are handled when items are equipped. Needs to be more generic, a more elegant solution
+		so as to accomodate all other scenarios. 
+	equipped item. 

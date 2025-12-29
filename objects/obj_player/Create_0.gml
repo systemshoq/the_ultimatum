@@ -19,6 +19,7 @@ cursor_sprite = spr_cursor_pointer;
 // conditionals
 can_accept_input = true;
 
+current_item_equipped = noone;
 
 
 // track story progress of player, 10 is story completion

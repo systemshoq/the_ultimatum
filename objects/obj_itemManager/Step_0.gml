@@ -1,15 +1,22 @@
 if (room == room_inventoryScreen) {
 	
-	up_key = keyboard_check_pressed(vk_up) or keyboard_check_pressed(ord("W"));
-	down_key = keyboard_check_pressed(vk_down) or keyboard_check_pressed(ord("S"));
-	left_key = keyboard_check_pressed(vk_left) or keyboard_check_pressed(ord("A"));
-	right_key = keyboard_check_pressed(vk_right) or keyboard_check_pressed(ord("D"));
-	select_key_main = keyboard_check_pressed(vk_enter);
-	select_key_secondary = keyboard_check_pressed(vk_space);
-	return_key = keyboard_check_pressed(vk_tab);
-	next_screen = keyboard_check_pressed(ord("E"));
-	prev_screen = keyboard_check_pressed(ord("Q"));
-
+	if (!all_item_objs_created) {
+		for (var i = 0; i <= 2; i++) {
+			for (var j = 0; j <= 4; j++) {
+				if (global.inventory_options[i, j] != pointer_null and global.inventory_options[i, j] != undefined) {
+					var _itemInst = instance_create_layer(
+						128 + 176 * global.inventory_options[i, j].currentMenuPosition,
+						224 + 144 * global.inventory_options[i, j].currentMenuLevel,
+						"Instances",
+						obj_item_in_inventory,
+					);
+					_itemInst.sprite_index = global.inventory_options[i, j].sprite;
+					ds_list_add(list_of_drawn_item_objs, _itemInst);
+				}
+			}
+		}
+		all_item_objs_created = true;
+	}
 	
 	if (return_key) {
 		menu_level = 0;
@@ -17,12 +24,19 @@ if (room == room_inventoryScreen) {
 		obj_player.visible = true;
 		room_goto(global.previous_room);
 		global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
+		ds_list_clear(list_of_drawn_item_objs);
+		all_item_objs_created = false;
 	}
+	
+	
+	return_key = keyboard_check_pressed(vk_tab);
 
 	// NAVIGATE MENU 
+	/*
 	position += right_key - left_key;
 	if position > 4 { position = 0 };
 	if position < 0 { position = 4 };
+	
 
 	// relative to inventory layout, pressing down will count higher and move 
 	// cursor down and up will count to lower numbers, while still moving cursor up
@@ -40,7 +54,7 @@ if (room == room_inventoryScreen) {
 		}
 	}
 	
-	
+	*/
 	// SWAP PERMANENT_WEAPONs between inventory options and equipment_main
 	/*if (select_key_main) {
 		if (option[menu_level, position] == pointer_null) {

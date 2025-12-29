@@ -2,7 +2,7 @@ draw_set_font(global.font_main);
 
 switch (room) {
 		case room_inventoryScreen: 
-		
+			/*
 			for (var i = 0; i <= 2; i++) {
 				for (var j = 0; j <= 4; j++) {
 					if (global.inventory_options[i, j] != pointer_null and global.inventory_options[i, j] != undefined) {
@@ -15,7 +15,7 @@ switch (room) {
 					}
 				} 
 			}
-			
+			*/
 			// draw underline cursor
 			draw_sprite(spr_currentItemHighlight, image_index, 128 + (176 * position), 224 + (144 * menu_level));
 

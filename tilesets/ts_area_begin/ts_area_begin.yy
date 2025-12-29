@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"spr_area_begin",
-    "path":"sprites/spr_area_begin/spr_area_begin.yy",
+    "name":"spr_area_begin_door_closed",
+    "path":"sprites/spr_area_begin_door_closed/spr_area_begin_door_closed.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{

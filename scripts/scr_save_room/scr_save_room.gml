@@ -4,6 +4,9 @@ function scr_save_room(){
 		var _playerNum = instance_number(obj_player);
 		var _itemNum = instance_number(obj_item);
 		var _npcNum = instance_number(obj_npc);
+		var _entranceNum = instance_number(obj_entrance);
+		var _tileMap = layer_tilemap_get_id("background_tiles");
+		var _tileSet = tilemap_get_tileset(_tileMap);
 		
 		var _roomStruct = {
 			playerNum : _playerNum,
@@ -12,6 +15,9 @@ function scr_save_room(){
 			itemData : array_create(_itemNum),
 			npcNum : _npcNum,
 			npcData : array_create(_npcNum),
+			entranceNum : _entranceNum,
+			entranceData : array_create(_entranceNum),
+			currentTileSet : _tileSet,
 		}
 		
 		//get the data from the objects to be saved
@@ -26,6 +32,19 @@ function scr_save_room(){
 			}
 		}
 		
+		//entrances
+		for (var i = 0; i < _entranceNum; i++) {
+			var _inst = instance_find(obj_entrance, i);
+			_roomStruct.entranceData[i] = {
+				x : _inst.x,
+				y : _inst.y,
+				image_xscale : _inst.image_xscale,
+				image_yscale : _inst.image_yscale,
+				init_unlock : _inst.init_unlock,
+				door_is_locked : _inst.door_is_locked,
+				target_room : _inst.target_room,
+			}
+		}
 		
 		//items to pick up
 		for (var i = 0; i < _itemNum; i++) {

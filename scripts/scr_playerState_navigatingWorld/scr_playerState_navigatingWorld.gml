@@ -1,7 +1,35 @@
 function scr_playerState_navigatingWorld(){
-	// Change cursor when hovering over obviously interactive object (door, item, npc)
-
-	
+	if (current_item_equipped != noone) {
+		switch (current_item_equipped) {
+			case spr_house_key: 
+				cursor_sprite = spr_house_key;
+				break;
+				
+			default:
+				break;	
+		}	
+		if (mouse_check_button_pressed(mb_left)) { 
+			var _objInst = instance_position(mouse_x, mouse_y, all);
+			show_debug_message(_objInst.sprite_index);
+			
+			switch (_objInst.object_index) {
+				case obj_entrance:
+					_objInst.init_unlock = true;
+					break;
+				
+				case noone: 
+					break;
+				
+				default:
+					break;
+			}
+		}
+		/*
+		if (position_meeting(mouse_x, mouse_y, id)) {
+			
+		} 
+		*/
+	}
 
 	if (input_check_pressed("inventory")) {
 		global.previous_room = room;

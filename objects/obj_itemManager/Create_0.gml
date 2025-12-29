@@ -10,6 +10,11 @@ itemDesc_y = 560;
 x_border = 0;
 y_border = 0;
 
+all_item_objs_created = false;
+list_of_drawn_item_objs = ds_list_create();
+
+return_key = false;
+
 
 // item constructor
 function create_item(_name, _desc, _spr, _eqpd, _strength, _val, _type, _mnuLvl, _mnuPos,
