@@ -8,16 +8,21 @@ function scr_playerState_navigatingWorld(){
 			default:
 				break;	
 		}	
+		
 		if (mouse_check_button_pressed(mb_left)) { 
 			var _objInst = instance_position(mouse_x, mouse_y, all);
-			show_debug_message(_objInst.sprite_index);
 			
 			switch (_objInst.object_index) {
 				case obj_entrance:
 					_objInst.init_unlock = true;
+					current_item_equipped = noone;
+					cursor_sprite = spr_cursor_pointer;
+					
+					
 					break;
 				
 				case noone: 
+					cursor_sprite = spr_cursor_pointer;
 					break;
 				
 				default:

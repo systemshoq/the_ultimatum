@@ -16,7 +16,6 @@ switch (text_id) {
 				}
 			}
 			
-			show_debug_message(current_local_stage_num);
 			switch (current_local_stage_num) {
 				case 0:
 					// initializing case
@@ -44,23 +43,19 @@ switch (text_id) {
 					break;
 					
 				case 2:
-					if (obj_player.can_accept_input and position_meeting(mouse_x, mouse_y, id)) {
+					/*if (obj_player.can_accept_input and position_meeting(mouse_x, mouse_y, id)) {
 						if (mouse_check_button_pressed(mb_left) and can_accept_input) { 
 							sprite_index = spr_kahmji_disappear;
 							animation_still_playing = true;
 							can_accept_input = false;
 						}
-					} 
+					} */
 					break;
 					
 				default:
 					break;
 			}
 			break;
-	
-	
-	
-	
 	
 		default: 
 			break;

@@ -17,10 +17,12 @@ return_key = false;
 
 
 // item constructor
-function create_item(_name, _desc, _spr, _eqpd, _strength, _val, _type, _mnuLvl, _mnuPos,
+function create_item(_name, _descBeforeUse, _descAfterUse, _hasBeenUsed, _spr, _eqpd, _strength, _val, _type, _mnuLvl, _mnuPos,
 					 _acquired) constructor {
-	name = _name;
-	description = _desc;
+	itemName = _name;
+	descriptionBeforeUse = _descBeforeUse;
+	descriptionAfterUse = _descAfterUse;
+	hasBeenUsed = _hasBeenUsed;
 	sprite = _spr;
 	equipped = _eqpd;
 	strength = _strength;
@@ -41,22 +43,12 @@ enum ITEM_TYPE {
 // create the items
 item_list = {
 	
-	key : new create_item(
+	"Key" : new create_item(
 		"Gold Key",
 		"It's gotta open something crazy important",
+		"Why was it locked from the inside?",
+		false,
 		spr_house_key,
-		false,
-		5,
-		0,
-		ITEM_TYPE.COLLECTIBLE,
-		pointer_null,
-		pointer_null,
-		false,
-	),
-	book : new create_item(
-		"Old ass book",
-		"Probably some nice new lingo in here",
-		spr_book,
 		false,
 		5,
 		0,
@@ -130,7 +122,7 @@ separationBetweenItems = 28;
 
 // inventory items 
 
-
+	
 	global.inventory_options[0, 0] = undefined;
 	global.inventory_options[0, 1] = undefined;
 	global.inventory_options[0, 2] = undefined;

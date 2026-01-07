@@ -11,6 +11,9 @@ if (room == room_inventoryScreen) {
 						obj_item_in_inventory,
 					);
 					_itemInst.sprite_index = global.inventory_options[i, j].sprite;
+					
+					// Get all item data from 
+					_itemInst.item_data = global.inventory_options[i, j].item;
 					ds_list_add(list_of_drawn_item_objs, _itemInst);
 				}
 			}

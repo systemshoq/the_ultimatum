@@ -132,7 +132,6 @@
     {"id":{"name":"obj_item_in_inventory","path":"objects/obj_item_in_inventory/obj_item_in_inventory.yy",},},
     {"id":{"name":"obj_item","path":"objects/obj_item/obj_item.yy",},},
     {"id":{"name":"obj_itemManager","path":"objects/obj_itemManager/obj_itemManager.yy",},},
-    {"id":{"name":"obj_kahmji","path":"objects/obj_kahmji/obj_kahmji.yy",},},
     {"id":{"name":"obj_Music_Manager","path":"objects/obj_Music_Manager/obj_Music_Manager.yy",},},
     {"id":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},

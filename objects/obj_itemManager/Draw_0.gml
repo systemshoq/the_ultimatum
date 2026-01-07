@@ -17,7 +17,7 @@ switch (room) {
 			}
 			*/
 			// draw underline cursor
-			draw_sprite(spr_currentItemHighlight, image_index, 128 + (176 * position), 224 + (144 * menu_level));
+			//draw_sprite(spr_currentItemHighlight, image_index, 128 + (176 * position), 224 + (144 * menu_level));
 
 			
 			
@@ -32,6 +32,12 @@ switch (room) {
 			
 			if (global.inventory_options_length != 0) {
 				if (global.inventory_options[menu_level, position] != pointer_null and global.inventory_options[menu_level, position] != undefined and global.inventory_options[menu_level, position].equipped == false) {
+					switch (global.inventory_options[i, j].item) {
+						case key:
+							break;
+						default:
+							break;
+					}
 					draw_text(itemDesc_x, itemDesc_y, global.inventory_options[menu_level, position].description);
 				}
 			}

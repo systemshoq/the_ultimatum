@@ -242,3 +242,32 @@ DONE
 		so as to accomodate all other scenarios. Also need to reset the cursor sprite after a single click with an equipped item.
 		It currently stays on the item sprite.
 	
+	
+================================================================================================================
+
+1/6/25:
+
+	TODO:
+	
+		I destroyed current implementation of items and how they exist in the game.
+		Need to rework everthing such that the "item_list" within the obj_itemManager
+		is what is referenced any time items are used in the game.
+		
+		1. When item is rendered to screen, that object will reference the 
+		item within the obj_itemManager.item_list.
+		
+		2. When item is collected, the item data in for the specific item in obj_itemManager.item_list 
+		will be altered to reflect the following:
+			* 'aquired' is set to true
+		
+		3. When the item exists in the inventory menu (iterate through 
+		obj_itemManager.item_list and check 'aquired' variable), that object will reference the 
+		item within the obj_itemManager.item_list. Item in the obj_itemManager will
+		have a variable "hasBeenUsed". This will be referenced when the inventory is loaded, for each
+		item in the inventory. Corresponding sprite_index and item description should be printed 
+		depending on whether hasBeenUsed is true or false for the specific item in question.
+		Item may not be equipable if hasBeenUsed is true
+		
+		
+		
+		
