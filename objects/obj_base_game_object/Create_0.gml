@@ -10,6 +10,8 @@ enum OBJ_TYPE {
 game_obj_type = noone;
 game_obj_asset = noone;
 
+progression_need_satisfied = false;
+
 // check if can enter door
 is_unlocked = true;
 // info if game object is a door

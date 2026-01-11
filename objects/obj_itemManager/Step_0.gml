@@ -10,10 +10,8 @@ if (room == room_inventoryScreen) {
 						"Instances",
 						obj_item_in_inventory,
 					);
-					_itemInst.sprite_index = global.inventory_options[i, j].sprite;
+					_itemInst.current_item = global.inventory_options[i, j];
 					
-					// Get all item data from 
-					_itemInst.item_data = global.inventory_options[i, j].item;
 					ds_list_add(list_of_drawn_item_objs, _itemInst);
 				}
 			}

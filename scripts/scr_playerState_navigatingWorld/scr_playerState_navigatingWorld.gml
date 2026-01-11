@@ -1,7 +1,7 @@
 function scr_playerState_navigatingWorld(){
 	if (current_item_equipped != noone) {
 		switch (current_item_equipped) {
-			case spr_house_key: 
+			case "Key": 
 				cursor_sprite = spr_house_key;
 				break;
 				
@@ -11,29 +11,20 @@ function scr_playerState_navigatingWorld(){
 		
 		if (mouse_check_button_pressed(mb_left)) { 
 			var _objInst = instance_position(mouse_x, mouse_y, all);
-			
-			switch (_objInst.object_index) {
-				case obj_entrance:
-					_objInst.init_unlock = true;
-					current_item_equipped = noone;
-					cursor_sprite = spr_cursor_pointer;
-					
-					
-					break;
+			if (_objInst != noone) {
+				switch (_objInst.object_index) {
+					case obj_entrance:
+						_objInst.init_unlock = true;
+						current_item_equipped.hasBeenUsed = true;
+						current_item_equipped = noone;
+						cursor_sprite = spr_cursor_pointer;
+						break;
 				
-				case noone: 
-					cursor_sprite = spr_cursor_pointer;
-					break;
-				
-				default:
-					break;
+					default:
+						break;
+				}
 			}
 		}
-		/*
-		if (position_meeting(mouse_x, mouse_y, id)) {
-			
-		} 
-		*/
 	}
 
 	if (input_check_pressed("inventory")) {

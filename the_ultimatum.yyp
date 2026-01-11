@@ -495,6 +495,8 @@
     {"id":{"name":"scr_macros","path":"scripts/scr_macros/scr_macros.yy",},},
     {"id":{"name":"scr_playerState_navigatingInventory","path":"scripts/scr_playerState_navigatingInventory/scr_playerState_navigatingInventory.yy",},},
     {"id":{"name":"scr_playerState_navigatingWorld","path":"scripts/scr_playerState_navigatingWorld/scr_playerState_navigatingWorld.yy",},},
+    {"id":{"name":"scr_playerState_noInventory","path":"scripts/scr_playerState_noInventory/scr_playerState_noInventory.yy",},},
+    {"id":{"name":"scr_playerState_notAcceptingInput","path":"scripts/scr_playerState_notAcceptingInput/scr_playerState_notAcceptingInput.yy",},},
     {"id":{"name":"scr_playerState_textBox","path":"scripts/scr_playerState_textBox/scr_playerState_textBox.yy",},},
     {"id":{"name":"scr_randomDrop","path":"scripts/scr_randomDrop/scr_randomDrop.yy",},},
     {"id":{"name":"scr_save_game","path":"scripts/scr_save_game/scr_save_game.yy",},},

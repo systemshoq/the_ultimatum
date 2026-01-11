@@ -1,3 +1,24 @@
+if (init_unlock and door_is_locked) {
+	var _tileMap = layer_tilemap_get_id("background_tiles");
+	if (_tileMap != -1) {
+		tilemap_tileset(_tileMap, ts_area_begin_door_open);
+	}
+	door_is_locked = false;
+}
+	
+if (mouse_check_button_pressed(mb_left) 
+	and position_meeting(mouse_x, mouse_y, id) 
+	and global.playerState != PLAYER_STATE.NOT_ACCEPTING_INPUT
+	and global.playerState != PLAYER_STATE.NO_INVENTORY) { 
+		if (!door_is_locked) {
+			global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
+			global.isPerformingTransition = true;
+			global.transitionHasEnded = false;
+			room = target_room;
+		} 
+}
+
+/*
 if (room == room_begin) {
 	if (init_unlock and door_is_locked) {
 		var _tileMap = layer_tilemap_get_id("background_tiles");
@@ -7,7 +28,7 @@ if (room == room_begin) {
 		door_is_locked = false;
 	}
 	
-	if (mouse_check_button_pressed(mb_left) and position_meeting(mouse_x, mouse_y, id)) { 
+	if (mouse_check_button_pressed(mb_left) and position_meeting(mouse_x, mouse_y, id) and global.playerState != PLAYER_STATE.NOT_ACCEPTING_INPUT) { 
 		if (init_unlock and !door_is_locked) {
 			global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
 			global.isPerformingTransition = true;
@@ -16,7 +37,7 @@ if (room == room_begin) {
 		} 
 	}
 	
-} else if (obj_player.can_accept_input and position_meeting(mouse_x, mouse_y, id)) {
+} else if (global.playerState != PLAYER_STATE.NOT_ACCEPTING_INPUT and position_meeting(mouse_x, mouse_y, id)) {
 	if (mouse_check_button_pressed(mb_left) and can_accept_input and !door_is_locked) { 
 		global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
 		global.isPerformingTransition = true;
@@ -24,3 +45,5 @@ if (room == room_begin) {
 		room = target_room;
 	}
 } 
+
+

@@ -30,18 +30,23 @@ switch (room) {
 	
 			// draw text for individual item description display
 			
+			/*
 			if (global.inventory_options_length != 0) {
 				if (global.inventory_options[menu_level, position] != pointer_null and global.inventory_options[menu_level, position] != undefined and global.inventory_options[menu_level, position].equipped == false) {
-					switch (global.inventory_options[i, j].item) {
-						case key:
+					if (global.inventory_options[menu_level, position].hasBeenUsed) {
+							draw_text(itemDesc_x, itemDesc_y, global.inventory_options[menu_level, position].descriptionAfterUse);
+					} else {
+						draw_text(itemDesc_x, itemDesc_y, global.inventory_options[menu_level, position].descriptionBeforeUse);
+					}
+				/*switch (global.inventory_options[menu_level, position.itemName]) {
+						case "Key":
 							break;
 						default:
 							break;
 					}
-					draw_text(itemDesc_x, itemDesc_y, global.inventory_options[menu_level, position].description);
 				}
 			}
-			break;
+			break;*/
 			
 	
 			

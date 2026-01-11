@@ -44,7 +44,7 @@ enum ITEM_TYPE {
 item_list = {
 	
 	"Key" : new create_item(
-		"Gold Key",
+		"Key",
 		"It's gotta open something crazy important",
 		"Why was it locked from the inside?",
 		false,

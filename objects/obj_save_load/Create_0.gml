@@ -16,6 +16,7 @@ global.roomData = {
 }
 
 global.gameProgress = {
-	current_stage_num : 1,
+	current_stage_num : 0,
 	final_stage_num : 10,
+	chapter_setUp_completed : false,
 }

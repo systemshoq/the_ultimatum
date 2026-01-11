@@ -245,7 +245,7 @@ DONE
 	
 ================================================================================================================
 
-1/6/25:
+1/6/26:
 
 	TODO:
 	
@@ -267,6 +267,35 @@ DONE
 		item in the inventory. Corresponding sprite_index and item description should be printed 
 		depending on whether hasBeenUsed is true or false for the specific item in question.
 		Item may not be equipable if hasBeenUsed is true
+		
+		
+============================================================================================================
+
+1/11/26:
+
+	Items have been reworked such that all data with respect to each item comes from the obj_itemManager
+	definition in the item_list. So all data is accessed via that. I reworked how game progress is tracked.
+	The global.gameProgress struct holds necessary data for game progress tracking.
+	In the Step event for the obj_save_load, depending on the current stage number,
+	different things in game will be tracked to see if needs have been met to move on. For example,
+	when the game begins the stage is 0. The starting variables and data are set at the start of the stage,
+	and then specifically in order to progress to stage 1 and leave the cave, the obj_save_load Step event tracks
+	whether or not the obj for Kahmji has its needs met and the flag set to true for said needs.
+	The needs themselves are tracked by the obj_npc based on text_id. In each room, if an npc is present, and text_id is set in room
+	on obj's creation code.
+	Once obj_npc has had it's needs met, it will set a flag that corresponds to this, which is then seen by 
+	obj_save_load Step event, stage is incremented and clean up for next stage happens.
+	
+	TODO:
+	
+		Need to alter behavior when item is equipped, such that if have something equipped and leave the room,
+		the "current equipped" variable is reset to nothing. Might also experiment with any clicks at all
+		when an item is equipped will lead to changing equipped back to nothing.
+		
+		Also need to further test current implementation of progress tracking with more content. What
+		will the next stage be and how will it be tracked? Can I use the current implementation for the
+		next idea, or does it force a rework?
+	
 		
 		
 		

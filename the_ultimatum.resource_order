@@ -411,6 +411,8 @@
     {"name":"scr_load_game","order":1,"path":"scripts/scr_load_game/scr_load_game.yy",},
     {"name":"scr_playerState_navigatingInventory","order":12,"path":"scripts/scr_playerState_navigatingInventory/scr_playerState_navigatingInventory.yy",},
     {"name":"scr_playerState_navigatingWorld","order":9,"path":"scripts/scr_playerState_navigatingWorld/scr_playerState_navigatingWorld.yy",},
+    {"name":"scr_playerState_noInventory","order":14,"path":"scripts/scr_playerState_noInventory/scr_playerState_noInventory.yy",},
+    {"name":"scr_playerState_notAcceptingInput","order":13,"path":"scripts/scr_playerState_notAcceptingInput/scr_playerState_notAcceptingInput.yy",},
     {"name":"scr_playerState_textBox","order":10,"path":"scripts/scr_playerState_textBox/scr_playerState_textBox.yy",},
     {"name":"scr_randomDrop","order":1,"path":"scripts/scr_randomDrop/scr_randomDrop.yy",},
     {"name":"scr_save_game","order":1,"path":"scripts/scr_save_game/scr_save_game.yy",},

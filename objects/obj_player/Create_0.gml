@@ -1,6 +1,8 @@
 enum PLAYER_STATE {
 	NAVIGATING_WORLD,
-	NAVIGATING_INVENTORY
+	NAVIGATING_INVENTORY,
+	NOT_ACCEPTING_INPUT,
+	NO_INVENTORY,
 }
 
 enum SCREEN_STATE {
@@ -21,6 +23,8 @@ can_accept_input = true;
 
 current_item_equipped = noone;
 
+current_local_stage_num = 0;
+
 
 // track story progress of player, 10 is story completion
 story_progress = 0;
@@ -31,7 +35,7 @@ list_of_rooms_visited = ds_list_create();
 is_experiencing_for_the_first_time = false;
 
 //global variables defined
-global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
+global.playerState = PLAYER_STATE.NO_INVENTORY;
 global.screenState = SCREEN_STATE.STATIONARY;
 global.player_health = health_base;
 global.previous_room = noone;
