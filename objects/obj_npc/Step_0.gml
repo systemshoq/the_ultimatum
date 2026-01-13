@@ -28,6 +28,29 @@ switch (text_id) {
 			}
 			break;
 			
+		case "bill":
+			switch (global.gameProgress.current_stage_num) {
+				case 0:
+					break;
+				
+				case 1: 
+					if (!npc_setUp_completed) {
+						sprite_index = spr_bill;
+						npc_setUp_completed = true;
+					}
+					if (position_meeting(mouse_x, mouse_y, id) and mouse_check_button_pressed(mb_left)) {
+						global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
+						global.isPerformingTransition = true;
+						global.transitionHasEnded = false;
+						room = room_meeting_at_the_rock;
+					}
+					break;
+					
+				default:
+					break;
+			}
+			break;
+		
 		default: 
 			break;
 }

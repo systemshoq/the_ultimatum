@@ -295,7 +295,18 @@ DONE
 		Also need to further test current implementation of progress tracking with more content. What
 		will the next stage be and how will it be tracked? Can I use the current implementation for the
 		next idea, or does it force a rework?
+		
+=================================================================================================================
+
+1/12/26:
+
+	Item unequips and mouse returns to normal pointer when entrances are clicked so far, and if the inventory key is
+	pressed.
 	
+	TODO: 
+		Still need to further test current implementation of progress tracker. Began work adding npc Bill.
+		Use this new npc and its content to add more to game and test progress tracking and playing certain animations in 
+		sequence. Can also start to experiment with Text subtitles and voice over.
 		
 		
 		

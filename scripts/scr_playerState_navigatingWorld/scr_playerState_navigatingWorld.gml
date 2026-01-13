@@ -27,10 +27,13 @@ function scr_playerState_navigatingWorld(){
 		}
 	}
 
+
 	if (input_check_pressed("inventory")) {
 		global.previous_room = room;
 		global.playerState = PLAYER_STATE.NAVIGATING_INVENTORY;
 		obj_player.visible = false;
+		current_item_equipped = noone;
+		cursor_sprite = spr_cursor_pointer;
 		room_goto(room_inventoryScreen);
 	}
 }
