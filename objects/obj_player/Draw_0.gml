@@ -1,1 +1,1 @@
-draw_self();
+if (room != room_title_screen) {draw_self();}

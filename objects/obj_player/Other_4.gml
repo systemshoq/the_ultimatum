@@ -22,6 +22,10 @@ switch (room) {
 	case room_hanging_note:
 		obj_player.visible = false;
 		break;
+		
+	case room_meeting_at_the_rock:
+		obj_player.sprite_index = spr_player_shortArms;
+		break;
 	
 	default:
 		break;

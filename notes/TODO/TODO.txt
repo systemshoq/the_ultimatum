@@ -309,5 +309,21 @@ DONE
 		sequence. Can also start to experiment with Text subtitles and voice over.
 		
 		
+===================================================================================================================
+
+1/15/26:
+
+	The Disgusting Brothers have entered the fray.
+	
+	TODO:
+		Working on dealing with Vox for each npc. Right now, the collections of vox file names are defined in the 
+		obj_Vox_Manager. In the obj_npc during the step event, after identifying npc in question, checks current stage
+		and then checks the current room and sets the possible vox files for the given room during the given game stage.
+		There are passive vox files for the occasion and active ones. Active defines the vox that are played when the player 
+		is interacting with the npc via click and then speak, or some other trigger has set off the npc Monologue.
 		
-		
+		REAL TODO:
+			Need to work out how to iterate through the possible vox lines and play them when appropriate.
+			For passive lines, generate random number to get probability that ANY passive vox will play at all
+			(maybe like 25% of the time, different % for some characters) and then get a random number between 0 
+			and the length of the array that holds the current possible passive or active vox.

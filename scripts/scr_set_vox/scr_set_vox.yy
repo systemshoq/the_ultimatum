@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_set_vox",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_set_vox",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Sounds/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

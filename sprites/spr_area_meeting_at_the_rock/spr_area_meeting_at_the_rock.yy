@@ -12,16 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"1ae2e775-4db0-4c48-bee1-b49eaba5b7e3","name":"1ae2e775-4db0-4c48-bee1-b49eaba5b7e3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"f7c767c7-0e05-43cc-bf81-5338ee760d74","name":"f7c767c7-0e05-43cc-bf81-5338ee760d74","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0b4e1af7-a6e2-46bb-b831-f392dd5c07c4","name":"0b4e1af7-a6e2-46bb-b831-f392dd5c07c4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":768,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"0f90230f-e2e3-45c2-b2e0-287a48718c95","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"0f90230f-e2e3-45c2-b2e0-287a48718c95","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"5118fe29-29c0-41b5-a349-966b2454ee3f","blendMode":0,"displayName":"default","isLocked":false,"name":"5118fe29-29c0-41b5-a349-966b2454ee3f","opacity":14.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"e6123019-c549-43dd-aab0-c55d9790cb3c","blendMode":0,"displayName":"default","isLocked":false,"name":"e6123019-c549-43dd-aab0-c55d9790cb3c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_area_meeting_at_the_rock",
   "nineSlice":null,
@@ -51,7 +49,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":2.0,
+    "length":1.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -71,11 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1ae2e775-4db0-4c48-bee1-b49eaba5b7e3","path":"sprites/spr_area_meeting_at_the_rock/spr_area_meeting_at_the_rock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"7dcce1aa-f99a-43ad-970a-ab26948d911b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f7c767c7-0e05-43cc-bf81-5338ee760d74","path":"sprites/spr_area_meeting_at_the_rock/spr_area_meeting_at_the_rock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"ed43fa4f-edaa-49ef-b3ea-cf223e93da37","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0b4e1af7-a6e2-46bb-b831-f392dd5c07c4","path":"sprites/spr_area_meeting_at_the_rock/spr_area_meeting_at_the_rock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6f900f93-a81c-4154-8134-6e0603ab22a0","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

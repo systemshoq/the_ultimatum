@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"vox_dB_passiveVox_4",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":4.0,
+  "exportDir":"",
+  "name":"vox_dB_passiveVox_4",
+  "parent":{
+    "name":"Passive Vox",
+    "path":"folders/Sounds/VOX/Disgusting Brothers/Passive Vox.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"vox_dB_passiveVox_4.wav",
+  "volume":1.0,
+}

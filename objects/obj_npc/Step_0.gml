@@ -28,32 +28,81 @@ switch (text_id) {
 			}
 			break;
 			
-		case "bill":
+		case "the disgusting brothers":
 			switch (global.gameProgress.current_stage_num) {
 				case 0:
 					break;
 				
 				case 1: 
 					if (!npc_setUp_completed) {
-						sprite_index = spr_bill;
+						switch (room) {
+							case room_emerge:
+								sprite_index = spr_bill;
+								break;
+							
+							case room_meeting_at_the_rock:
+								sprite_index = spr_disgustingBros_pettingRock;
+								current_possible_passiveVox = global.vox_database.the_disgusting_brothers.passive_vox;
+								break;
+							
+							default: 
+								break;
+						}
 						npc_setUp_completed = true;
 					}
-					if (position_meeting(mouse_x, mouse_y, id) and mouse_check_button_pressed(mb_left)) {
-						global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
-						global.isPerformingTransition = true;
-						global.transitionHasEnded = false;
-						room = room_meeting_at_the_rock;
-					}
+					
+					switch (room) {
+							case room_emerge:
+								if (position_meeting(mouse_x, mouse_y, id) and mouse_check_button_pressed(mb_left)) {
+									global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
+									global.isPerformingTransition = true;
+									global.transitionHasEnded = false;
+									room = room_meeting_at_the_rock;
+								}
+								break;
+							
+							case room_meeting_at_the_rock:
+								if (!passiveVoxSet) {
+									scr_set_vox(vox_disgustingBros_rockLaugh);
+									passiveVoxSet = true;
+								}
+								
+								
+								break;
+							
+							default: 
+								break;
+						}
+					
 					break;
 					
 				default:
 					break;
 			}
+			
 			break;
 		
 		default: 
 			break;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 		
 		/*
 			if (current_local_stage_num == global.gameProgress.current_stage_num) {
