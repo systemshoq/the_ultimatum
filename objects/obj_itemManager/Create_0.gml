@@ -57,6 +57,20 @@ item_list = {
 		pointer_null,
 		false,
 	),
+	"Warning" : new create_item(
+		"Warning",
+		"Do I have time to warn everyone?",
+		"<default>",
+		false,
+		spr_warning,
+		false,
+		5,
+		0,
+		ITEM_TYPE.COLLECTIBLE,
+		pointer_null,
+		pointer_null,
+		false,
+	),
 	/*
 	sword2 : new create_item(
 		"Sharpened Short Sword",

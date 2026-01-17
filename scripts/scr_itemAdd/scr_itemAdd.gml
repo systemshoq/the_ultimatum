@@ -14,6 +14,8 @@ function scr_itemAdd(_item, _type){
 								global.inventory_options[i, j].currentMenuPosition = j;
 								
 								_itemPlacedInOptions = true;
+								
+								
 								/*
 								global.inventory_options[i, j].item = _item;
 								global.inventory_options[i, j].currentMenuLevel = i;

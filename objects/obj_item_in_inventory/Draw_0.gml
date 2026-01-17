@@ -9,6 +9,11 @@ if (room == room_inventoryScreen) {
 					image_speed = 0;
 				}
 				break;
+				
+			case "Warning":
+				sprite_index = spr_warning;
+				break;
+				
 			default:
 				break;
 		}

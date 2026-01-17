@@ -7,7 +7,11 @@ if (!item_sprite_set) {
 }
 
 if (position_meeting(mouse_x, mouse_y, id) and mouse_check_button_pressed(mb_left)) {
-	scr_itemAdd(current_item, current_item.itemType);	
+	if (current_item == obj_itemManager.item_list."Key") {
+		scr_itemAdd(obj_itemManager.item_list."Warning", obj_itemManager.item_list."Warning".itemType);	
+		scr_itemAdd(current_item, current_item.itemType);	
+	}
+	
 	current_item.acquired = true;
 	instance_destroy();
 }

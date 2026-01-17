@@ -26,6 +26,12 @@ switch (global.gameProgress.current_stage_num) {
 		break;
 		
 	case 1:
+		if (!global.gameProgress.chapter_setUp_completed) {
+			
+			global.gameProgress.chapter_setUp_completed = true;
+		}
+		
+		
 		break;
 		
 	default:

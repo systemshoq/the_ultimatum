@@ -1,23 +1,19 @@
 function scr_playerState_navigatingWorld(){
 	if (current_item_equipped != noone) {
-		switch (current_item_equipped) {
-			case "Key": 
-				cursor_sprite = spr_house_key;
-				break;
-				
-			default:
-				break;	
-		}	
+			
 		
 		if (mouse_check_button_pressed(mb_left)) { 
 			var _objInst = instance_position(mouse_x, mouse_y, all);
 			if (_objInst != noone) {
 				switch (_objInst.object_index) {
 					case obj_entrance:
-						_objInst.init_unlock = true;
-						current_item_equipped.hasBeenUsed = true;
-						current_item_equipped = noone;
-						cursor_sprite = spr_cursor_pointer;
+						if (current_item_equipped == obj_itemManager.item_list."Key") {
+							_objInst.init_unlock = true;
+							current_item_equipped.hasBeenUsed = true;
+							current_item_equipped = noone;
+							cursor_sprite = spr_cursor_pointer;
+						}
+						
 						break;
 				
 					default:

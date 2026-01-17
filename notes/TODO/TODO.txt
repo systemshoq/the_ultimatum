@@ -345,3 +345,7 @@ DONE
 		
 		ALSO need to work in taking the original warning paper as using that to equip from inventory and 
 		clicking on NPC's with that equipped begins the process of warning them about the floods.
+		
+	UPDATE:
+		Added warning paper as item in inventory that can be equipped. Need to edit NPC to react to click in general
+		and also react depending on equipped item. Still need to work on that first bit up there ^

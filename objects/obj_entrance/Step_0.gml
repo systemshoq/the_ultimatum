@@ -1,3 +1,11 @@
+if (target_room == room_hanging_note) {
+	if (obj_itemManager.item_list."Key".acquired) {	
+		instance_destroy();
+	}
+}
+
+
+
 if (init_unlock and door_is_locked) {
 	var _tileMap = layer_tilemap_get_id("background_tiles");
 	if (_tileMap != -1) {
@@ -19,6 +27,8 @@ if (mouse_check_button_pressed(mb_left)
 			room = target_room;
 		} 
 }
+
+
 
 /*
 if (room == room_begin) {
