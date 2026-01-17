@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":4.0,
+  "duration":4.5,
   "exportDir":"",
   "name":"vox_dB_passiveVox_3",
   "parent":{

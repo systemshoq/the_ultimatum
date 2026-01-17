@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":65.882355,
+  "duration":47.058865,
   "exportDir":"",
   "name":"music_against_all_odds",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":44100,
+  "sampleRate":11025,
   "soundFile":"music_against_all_odds.wav",
   "volume":1.0,
 }

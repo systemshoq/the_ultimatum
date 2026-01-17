@@ -1,11 +1,10 @@
-global.currentTransitionType = pointer_null;
 global.active_currentTransitionType = pointer_null;
 global.isPerformingTransition = false;
-global.transitionHasEnded = false;	
+global.transitionHasEnded = true;	
 
-global.alpha = 1;
-global.targetAlpha = 0;
-global.alpha_delta = 0.025;
+
+layer = layer_get_id("Transition");
+depth = -99999;
 
 enum TRANSITION_TYPE {
 	GOING_BETWEEN_ROOMS,

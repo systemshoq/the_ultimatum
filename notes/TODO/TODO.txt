@@ -327,3 +327,21 @@ DONE
 			For passive lines, generate random number to get probability that ANY passive vox will play at all
 			(maybe like 25% of the time, different % for some characters) and then get a random number between 0 
 			and the length of the array that holds the current possible passive or active vox.
+			
+			
+================================================================================================================
+
+1/17/26:
+
+	Did a whole lotta work. Added room transitions. Working on sound design and sfx manager implementation.
+	Set up scaffolding to play a sound effect when exiting and entering inventory. Works as  concept,
+	but need to record some soft non-offensive sound to replace what is there for each now. 
+	
+	TODO:
+		Work towards concrete decisions on sound design for game over all. Fidelity of sfx and
+		vox and music. I like the idea of recording sounds with microphone and approximate sounds I want
+		in game. Like for wind, idk maybe record a fan and then bit crush it? maybe make wave sounds with mouth and
+		bitcrush that? I want sounds like wind trees swaying, Paper rustleing, rubbing hand across rock.
+		
+		ALSO need to work in taking the original warning paper as using that to equip from inventory and 
+		clicking on NPC's with that equipped begins the process of warning them about the floods.

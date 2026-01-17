@@ -56,15 +56,24 @@ switch (text_id) {
 								if (position_meeting(mouse_x, mouse_y, id) and mouse_check_button_pressed(mb_left)) {
 									global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
 									global.isPerformingTransition = true;
-									global.transitionHasEnded = false;
+									//global.transitionHasEnded = false;
 									room = room_meeting_at_the_rock;
 								}
 								break;
 							
 							case room_meeting_at_the_rock:
-								if (!passiveVoxSet) {
-									scr_set_vox(vox_disgustingBros_rockLaugh);
-									passiveVoxSet = true;
+								
+								if (irandom(4) == 1 and !is_giving_vox) {
+									scr_set_vox(current_possible_passiveVox[irandom(4)]);
+									is_giving_vox = true;
+									time_between_vox = 5;
+								}
+								if (time_between_vox > 0) {
+									time_between_vox -= delta_time / 1000000;
+								}
+								if (time_between_vox <= 0) {
+									is_giving_vox = false;
+									time_between_vox = 0;
 								}
 								
 								

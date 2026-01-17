@@ -6,7 +6,7 @@ if (vox_asset != target_vox_asset) {
 	if (audio_exists(target_vox_asset)) {
 		
 			// play music and store it's instance in a variable
-			vox_instance = audio_play_sound(target_vox_asset, 4, true);
+			vox_instance = audio_play_sound(target_vox_asset, 4, false );
 	
 			// start music's volume at 0
 			audio_sound_gain( vox_instance, 0, 0);

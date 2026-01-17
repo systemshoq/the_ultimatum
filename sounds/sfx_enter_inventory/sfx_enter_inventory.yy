@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"vox_disgustingBros_rockLaugh",
+  "%Name":"sfx_enter_inventory",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,17 +10,17 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":22.718004,
+  "duration":0.5,
   "exportDir":"",
-  "name":"vox_disgustingBros_rockLaugh",
+  "name":"sfx_enter_inventory",
   "parent":{
-    "name":"Disgusting Brothers",
-    "path":"folders/Sounds/VOX/Disgusting Brothers.yy",
+    "name":"SFX",
+    "path":"folders/Sounds/SFX.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"vox_disgustingBros_rockLaugh.wav",
+  "soundFile":"sfx_enter_inventory.wav",
   "volume":1.0,
 }

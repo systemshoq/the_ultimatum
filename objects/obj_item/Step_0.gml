@@ -6,7 +6,7 @@ if (!item_sprite_set) {
 	sprite_index = current_item.sprite;
 }
 
-if (position_meeting(mouse_x, mouse_y, id)) {
+if (position_meeting(mouse_x, mouse_y, id) and mouse_check_button_pressed(mb_left)) {
 	scr_itemAdd(current_item, current_item.itemType);	
 	current_item.acquired = true;
 	instance_destroy();

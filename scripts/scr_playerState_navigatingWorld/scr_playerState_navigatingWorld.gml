@@ -29,6 +29,7 @@ function scr_playerState_navigatingWorld(){
 
 
 	if (input_check_pressed("inventory")) {
+		obj_SFX_Manager.play_sfx(global.sfx_database.enter_inventory, 1, false);
 		global.previous_room = room;
 		global.playerState = PLAYER_STATE.NAVIGATING_INVENTORY;
 		obj_player.visible = false;

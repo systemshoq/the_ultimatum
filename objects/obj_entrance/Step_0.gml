@@ -13,7 +13,6 @@ if (mouse_check_button_pressed(mb_left)
 		if (!door_is_locked) {
 			global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
 			global.isPerformingTransition = true;
-			global.transitionHasEnded = false;
 			var _playerInst = instance_find(obj_player, 0);
 			_playerInst.current_item_equipped = noone;
 			cursor_sprite = spr_cursor_pointer;

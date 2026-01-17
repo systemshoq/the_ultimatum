@@ -46,18 +46,19 @@ if (music_asset != target_music_asset) {
 
 // Main music volume
 if (audio_is_playing(music_instance)) {
-	// fade in the music 
-	if (music_fade_in_time > 0 ) {
-		if (music_fade_in_inst_volume < 1) {
-			music_fade_in_inst_volume += 1 / music_fade_in_time;
-		}	
-	// immediately start music if fade in time is 0 frames
-	} else {
-		music_fade_in_inst_volume = 1;
-	}
-	
-	// set the gain
-	audio_sound_gain(music_instance, music_fade_in_inst_volume * _finalVolume, 0);
+    // fade in the music 
+    if (music_fade_in_time > 0) {
+        if (music_fade_in_inst_volume < 1) {
+            music_fade_in_inst_volume += (delta_time / 1000000) / music_fade_in_time;
+            music_fade_in_inst_volume = min(music_fade_in_inst_volume, 1); // Clamp to 1
+        }    
+    // immediately start music if fade in time is 0 seconds
+    } else {
+        music_fade_in_inst_volume = 1;
+    }
+    
+    // set the gain
+    audio_sound_gain(music_instance, music_fade_in_inst_volume * _finalVolume, 0);
 }
 
 // Fading music out

@@ -1,6 +1,7 @@
 event_inherited();
 
-isGivingCutsceneDialogue = false;
+is_giving_vox = false;
+time_between_vox = 0;
 
 isPlayingPassiveVox = false;
 passiveVoxSet = false;
