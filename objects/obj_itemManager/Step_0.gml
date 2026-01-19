@@ -20,7 +20,6 @@ if (room == room_inventoryScreen) {
 	}
 	
 	if (return_key) {
-		obj_SFX_Manager.play_sfx(global.sfx_database.exit_inventory, 1, false);
 		menu_level = 0;
 		position = 0;
 		obj_player.visible = true;

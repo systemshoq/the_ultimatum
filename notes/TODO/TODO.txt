@@ -349,3 +349,17 @@ DONE
 	UPDATE:
 		Added warning paper as item in inventory that can be equipped. Need to edit NPC to react to click in general
 		and also react depending on equipped item. Still need to work on that first bit up there ^
+		
+		
+===================================================================================================================
+
+1/18/26:
+	
+	Recorded and implemented more sfx. 
+	
+	TODO:
+		Still need to edit NPC to react to click in general
+		and also react depending on equipped item. Still need to work on recording sounds like wind and trees.
+		Also need to alter beginning room to reflect warning note being ripped from wall.
+		All recorded sounds are first drafts until future notice. Good placeholders for now to flesh out feeling of game.
+		Was feeling a little too flat stanley. Need to put more thought into sound design over all!
