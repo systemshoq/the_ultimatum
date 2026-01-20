@@ -1,13 +1,13 @@
 {
   "$GMTileSet":"v1",
-  "%Name":"ts_area_begin_door_open",
+  "%Name":"ts_area_begin_warningAcquired_doorClosed",
   "autoTileSets":[],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,
     "TileSerialiseData":[],
   },
-  "name":"ts_area_begin_door_open",
+  "name":"ts_area_begin_warningAcquired_doorClosed",
   "out_columns":55,
   "out_tilehborder":2,
   "out_tilevborder":2,
@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"spr_area_begin_door_open",
-    "path":"sprites/spr_area_begin_door_open/spr_area_begin_door_open.yy",
+    "name":"spr_area_begin_warningAcquired_doorClosed",
+    "path":"sprites/spr_area_begin_warningAcquired_doorClosed/spr_area_begin_warningAcquired_doorClosed.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{

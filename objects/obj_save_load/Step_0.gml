@@ -10,6 +10,10 @@
 
 switch (global.gameProgress.current_stage_num) {
 	case 0:
+		// Set up the chapter
+		// Kahmji writes on wall, ends when player clicks npc
+		//
+		
 		if (!global.gameProgress.chapter_setUp_completed) {
 			global.playerState = PLAYER_STATE.NO_INVENTORY;
 			global.gameProgress.chapter_setUp_completed = true;
@@ -25,12 +29,30 @@ switch (global.gameProgress.current_stage_num) {
 		
 		break;
 		
+////////////////////////////////////////////////////////////////////////////////////
+
 	case 1:
+		// Set up the chapter
+		// Door is locked and player must equip key to unlock door and progress
+		//
+		
 		if (!global.gameProgress.chapter_setUp_completed) {
 			
 			global.gameProgress.chapter_setUp_completed = true;
 		}
 		
+		with (obj_entrance) {
+			if (target_room == room_emerge and progression_need_satisfied) {
+				global.gameProgress.current_stage_num++;
+				global.gameProgress.chapter_setUp_completed = false;
+			}
+		}
+		
+		break;
+		
+////////////////////////////////////////////////////////////////////////////////////
+		
+	case 2:
 		
 		break;
 		

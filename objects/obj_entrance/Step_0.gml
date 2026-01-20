@@ -6,13 +6,23 @@ if (target_room == room_hanging_note) {
 
 
 
+
+
 if (init_unlock and door_is_locked) {
-	var _tileMap = layer_tilemap_get_id("background_tiles");
-	if (_tileMap != -1) {
-		tilemap_tileset(_tileMap, ts_area_begin_door_open);
-		obj_SFX_Manager.play_sfx(global.sfx_database.door_open, 1, false);
+	switch (room) {
+		case room_begin:
+			var _tileMap = layer_tilemap_get_id("background_tiles");
+			if (_tileMap != -1) {
+				tilemap_tileset(_tileMap, ts_area_begin_door_open);
+				obj_SFX_Manager.play_sfx(global.sfx_database.door_open, 1, false);
+			}
+			door_is_locked = false;
+			progression_need_satisfied = true;
+	
+		default:
+			break
 	}
-	door_is_locked = false;
+	
 }
 	
 if (mouse_check_button_pressed(mb_left) 
