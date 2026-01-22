@@ -1,3 +1,4 @@
+show_debug_message(global.gameProgress.current_stage_num);
 switch (text_id) {
 		case "kahmji":
 			switch (global.gameProgress.current_stage_num) {
@@ -33,7 +34,7 @@ switch (text_id) {
 				case 0:
 					break;
 				
-				case 1: 
+				case 2: 
 					if (!npc_setUp_completed) {
 						switch (room) {
 							case room_emerge:
@@ -62,7 +63,6 @@ switch (text_id) {
 								break;
 							
 							case room_meeting_at_the_rock:
-								
 								if (irandom(4) == 1 and !is_giving_vox) {
 									scr_set_vox(current_possible_passiveVox[irandom(4)]);
 									is_giving_vox = true;
@@ -74,6 +74,9 @@ switch (text_id) {
 								if (time_between_vox <= 0) {
 									is_giving_vox = false;
 									time_between_vox = 0;
+								}
+								if (has_been_clicked) {
+									
 								}
 								
 								

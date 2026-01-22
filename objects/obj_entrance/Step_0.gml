@@ -13,7 +13,7 @@ if (init_unlock and door_is_locked) {
 		case room_begin:
 			var _tileMap = layer_tilemap_get_id("background_tiles");
 			if (_tileMap != -1) {
-				tilemap_tileset(_tileMap, ts_area_begin_door_open);
+				tilemap_tileset(_tileMap, ts_area_begin_warningAcquired_doorOpen);
 				obj_SFX_Manager.play_sfx(global.sfx_database.door_open, 1, false);
 			}
 			door_is_locked = false;

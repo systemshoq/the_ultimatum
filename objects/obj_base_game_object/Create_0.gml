@@ -12,6 +12,8 @@ game_obj_asset = noone;
 
 progression_need_satisfied = false;
 
+has_been_clicked = false;
+
 // check if can enter door
 is_unlocked = true;
 // info if game object is a door

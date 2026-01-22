@@ -1,7 +1,4 @@
 function scr_playerState_navigatingWorld(){
-	if (current_item_equipped != noone) {
-			
-		
 		if (mouse_check_button_pressed(mb_left)) { 
 			var _objInst = instance_position(mouse_x, mouse_y, all);
 			if (_objInst != noone) {
@@ -13,15 +10,23 @@ function scr_playerState_navigatingWorld(){
 							current_item_equipped = noone;
 							cursor_sprite = spr_cursor_pointer;
 						}
-						
 						break;
+						
+					case obj_item:
+						_objInst.has_been_clicked = true;
+						break;
+						
+					case obj_npc:
+						_objInst.has_been_clicked = true;
+						break;
+						
 				
 					default:
 						break;
 				}
 			}
 		}
-	}
+	
 
 
 	if (input_check_pressed("inventory")) {

@@ -7,6 +7,7 @@
 
 // XXXXXXXX NOT IN USE XXXXXXXXXXXXXXX
 
+show_debug_message(global.gameProgress.current_stage_num);
 
 switch (global.gameProgress.current_stage_num) {
 	case 0:
