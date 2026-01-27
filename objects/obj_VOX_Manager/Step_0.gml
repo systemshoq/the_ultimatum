@@ -21,4 +21,8 @@ if (audio_is_playing(vox_instance)) {
 	
 	// set the gain
 	audio_sound_gain(vox_instance, _finalVolume, 0);
+} else {
+	vox_asset = noone;
+	target_vox_asset = noone;
+	vox_instance = noone;
 }

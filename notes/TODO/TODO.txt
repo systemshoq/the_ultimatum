@@ -363,3 +363,13 @@ DONE
 		Also need to alter beginning room to reflect warning note being ripped from wall.
 		All recorded sounds are first drafts until future notice. Good placeholders for now to flesh out feeling of game.
 		Was feeling a little too flat stanley. Need to put more thought into sound design over all!
+		
+=====================================================================================================
+
+1/26/26:
+	
+	Tracking interactions for each click in the obj_npc step event.
+	
+	TODO:
+		Plan out what each interaction will be. Whether it be talking events, or interacting with various
+		items when equipped.

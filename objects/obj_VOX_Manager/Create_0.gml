@@ -17,6 +17,13 @@ music_fade_out_instances_time = array_create(0); // how fast each fade out shoul
 */
 
 global.vox_database = {
+	test : {
+		test_vox : [vox_test1,
+					vox_test2,
+					vox_test3,
+					vox_test4,
+					vox_test5,],
+	},
 	the_disgusting_brothers : {
 		passive_vox : [vox_dB_passiveVox_1,
 					   vox_dB_passiveVox_2,

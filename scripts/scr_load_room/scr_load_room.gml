@@ -9,6 +9,9 @@ function scr_load_room(){
 			case room_emerge:
 				_roomStruct = global.roomData.data_room_emerge;
 				break;
+			case room_meeting_at_the_rock:
+				_roomStruct = global.roomData.data_room_meeting_at_the_rock;
+				break;
 			case room_forests_edge:
 				_roomStruct = global.roomData.data_room_forests_edge;
 				break;
@@ -57,6 +60,7 @@ function scr_load_room(){
 		
 		// NPCs
 		if (instance_exists(obj_npc)) {instance_destroy(obj_npc);}
+		
 		for (var i = 0; i < _roomStruct.npcNum; i++) {
 			var _inst = instance_create_layer(_roomStruct.npcData[i].x, _roomStruct.npcData[i].y, "Instances", obj_npc); 
 			_inst.text_id = _roomStruct.npcData[i].text_id;
@@ -65,7 +69,9 @@ function scr_load_room(){
 			_inst.sprite_index = _roomStruct.npcData[i].sprite_index;
 			_inst.image_speed = _roomStruct.npcData[i].image_speed;
 			_inst.image_index = _roomStruct.npcData[i].image_index;
-			_inst.current_local_stage_num = _roomStruct.npcData[i].current_stage_num
+			_inst.current_local_stage_num = _roomStruct.npcData[i].current_stage_num;
+			_inst.interaction_count = _roomStruct.npcData[i].interaction_count;
 		}
+	
 		
 }

@@ -73,6 +73,7 @@ function scr_save_room(){
 				image_speed : _inst.image_speed,
 				image_index : _inst.image_index,
 				current_stage_num : _inst.current_local_stage_num,
+				interaction_count : _inst.interaction_count,
 			}
 			
 			//_roomStruct.itemsData[i].lastAlarmTime = _inst.alarm[ _roomStruct.itemsData[i].lastAlarmStage ];
@@ -89,6 +90,9 @@ function scr_save_room(){
 			case room_emerge:
 				global.roomData.data_room_emerge = _roomStruct;
 				break;
+			case room_meeting_at_the_rock:
+				global.roomData.data_room_meeting_at_the_rock = _roomStruct;
+				break;
 			case room_forests_edge:
 				global.roomData.data_room_forests_edge = _roomStruct;
 				break;
@@ -100,6 +104,7 @@ function scr_save_room(){
 				break;
 			case room_a_home:
 				global.roomData.data_room_a_home = _roomStruct;
+				break;
 		}
 		
 

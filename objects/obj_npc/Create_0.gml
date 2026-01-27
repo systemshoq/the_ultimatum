@@ -13,5 +13,9 @@ text_id = "";
 
 npc_setUp_completed = false;
 
+interaction_count = 0;
+
+has_been_warned = false;
+
 current_possible_passiveVox = array_create();
 current_possible_activeVox = array_create();

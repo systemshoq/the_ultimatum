@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"vox_test2",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.6250113,
+  "exportDir":"",
+  "name":"vox_test2",
+  "parent":{
+    "name":"Test",
+    "path":"folders/Sounds/VOX/Test.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"vox_test2.wav",
+  "volume":1.0,
+}
