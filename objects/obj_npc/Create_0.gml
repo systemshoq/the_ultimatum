@@ -6,8 +6,11 @@ time_between_vox = 0;
 isPlayingPassiveVox = false;
 passiveVoxSet = false;
 
+is_playing_active_vox = false;
+
 current_local_stage_num = undefined;
 animation_still_playing = false;
+animation_playing_backwards = false;
 
 text_id = "";
 

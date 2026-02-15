@@ -82,13 +82,19 @@ switch (text_id) {
 										is_giving_vox = false;
 										time_between_vox = 0;
 									}
-									if (has_been_clicked and !audio_is_playing(current_possible_activeVox[interaction_count])) {
-												audio_stop_sound(obj_VOX_Manager.vox_asset);
-												scr_set_vox(current_possible_activeVox[interaction_count]);
-												if (interaction_count + 1 >= array_length(current_possible_activeVox)) {
-													// do not increment
-												} else {interaction_count++;}
+									if (has_been_clicked and !is_playing_active_vox) {
+										if (!audio_is_playing(current_possible_activeVox[interaction_count])) {
+											audio_stop_sound(obj_VOX_Manager.vox_asset);
+											scr_set_vox(current_possible_activeVox[interaction_count]);
+											is_playing_active_vox = true;
+										} 
 										has_been_clicked = false;
+									}
+									if (!audio_is_playing(current_possible_activeVox[interaction_count]) and is_playing_active_vox) {
+										if (interaction_count + 1 >= array_length(current_possible_activeVox)) {
+											// do not increment
+										} else {interaction_count++;}
+										is_playing_active_vox = false;
 									}
 								
 								
@@ -106,6 +112,44 @@ switch (text_id) {
 			
 			
 			break;
+			
+		case "farley":
+			if (has_been_warned) {
+				// do something
+			} else {
+				if (!npc_setUp_completed) {
+					sprite_index = spr_farley_first_meeting;
+					npc_setUp_completed = true;
+				}
+				// deal with player clicks
+				if (position_meeting(mouse_x, mouse_y, id) and global.playerState == PLAYER_STATE.NAVIGATING_WORLD and has_been_clicked) {
+					
+					
+					if (obj_player.current_item_equipped == obj_itemManager.item_list."Warning") { 
+						with (obj_entrance) {
+							if (door_is_locked) {
+								door_is_locked = false;	
+							}
+						}
+						has_been_warned = true;
+					} else {
+						sprite_index = spr_farley_access_denied;
+						image_index = 0;
+						animation_still_playing = true;
+						can_accept_input = false;
+						global.playerState = PLAYER_STATE.NOT_ACCEPTING_INPUT;
+					}
+					
+					has_been_clicked = false;
+					
+				}
+				
+				if (image_index >= 15 and animation_still_playing) {
+					sprite_index = spr_farley_first_meeting;
+					global.playerState = PLAYER_STATE.NAVIGATING_WORLD;	
+					animation_still_playing = false;
+				}
+			}
 		
 		default: 
 			break;

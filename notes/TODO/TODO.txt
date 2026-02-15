@@ -372,4 +372,25 @@ DONE
 	
 	TODO:
 		Plan out what each interaction will be. Whether it be talking events, or interacting with various
-		items when equipped.
+		items when equipped. Record longer test VOX to test obj_npc accepting clicks while it is giving
+		VOX line as a result of a click. PLAN AND ACTUALLY WRITE!! WRITE WRITE WRITE!!!!!!
+		
+		
+=====================================================================================================
+
+1/30/26:
+	
+	Need to create room and npc that gives the power. Art should be as MINIMAL as possible for now. Need 
+	to program entire game before I start worrying about art. Can add stand in vocals, maybe sample something
+	Have something block path into the forrest entrance. Consult notes on phone.
+	
+=====================================================================================================
+
+2/14/26:
+	
+	Starting to implement sprites drawn in recent weeks. NPCs and backgrounds. Currently working on implementing
+	each step and NPC code to get player to Sin and get the power. Then need to add the animations for using the
+	power. Also need to figure out methods in code for drawing meandering line from player to click position
+	when using the power. Also need to work out how to take NPC or other sprite at any image_index for the
+	sprite and convert it into something that takes each pixel and animates it moving outward from center 
+	of sprite, also calculated.
