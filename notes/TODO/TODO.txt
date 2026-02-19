@@ -394,3 +394,11 @@ DONE
 	when using the power. Also need to work out how to take NPC or other sprite at any image_index for the
 	sprite and convert it into something that takes each pixel and animates it moving outward from center 
 	of sprite, also calculated.
+	
+=====================================================================================================
+
+2/18/26:
+	
+	Player now can charge and use the power. Player can hit NPC object with power and NPC has functionality 
+	to react to these hits. Now need to work more on dividing sprite into 25 or more sections and scatter
+	when hit by power. See how many sections can be used to divide sprite before it affects performance.

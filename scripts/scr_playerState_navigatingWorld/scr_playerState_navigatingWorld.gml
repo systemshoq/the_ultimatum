@@ -37,4 +37,33 @@ function scr_playerState_navigatingWorld(){
 		cursor_sprite = spr_cursor_pointer;
 		room_goto(room_inventoryScreen);
 	}
+	
+	if ((mouse_check_button(mb_right) or input_check("charge_power")) and power_acquired and can_use_power) {
+		if (sprite_index != spr_player_charging) {
+			sprite_index = spr_player_charging;
+		}
+		if (mouse_check_button_pressed(mb_left)) {
+			if (sprite_index != spr_player_using_power) {
+				image_index = 0;
+				sprite_index = spr_player_using_power;
+				global.playerState = PLAYER_STATE.NOT_ACCEPTING_INPUT;
+				can_use_power = false;
+				
+				var list = ds_list_create();
+			    var count = collision_point_list(mouse_x, mouse_y, obj_npc, false, true, list, false);
+			    if (count > 0) {
+			        var inst = list[| 0];
+			        inst.has_been_marked_for_death = true;
+			    }
+			    ds_list_destroy(list);
+				
+				
+				
+				alarm[11] = 5 * game_get_speed(gamespeed_fps);
+			}
+		}
+	} else if (sprite_index != spr_player_default) {
+		sprite_index = spr_player_default;
+	}
+	
 }

@@ -74,6 +74,7 @@ function scr_save_room(){
 				image_index : _inst.image_index,
 				current_stage_num : _inst.current_local_stage_num,
 				interaction_count : _inst.interaction_count,
+				has_been_warned : _inst.has_been_warned,
 			}
 			
 			//_roomStruct.itemsData[i].lastAlarmTime = _inst.alarm[ _roomStruct.itemsData[i].lastAlarmStage ];

@@ -1,6 +1,16 @@
 //show_debug_message(global.gameProgress.current_stage_num);
 
 switch (text_id) {
+		case "kahmji_test":
+			if (!npc_setUp_completed) {
+				sprite_index = spr_kahmji;
+				npc_setUp_completed = true;
+			}
+			if (has_been_marked_for_death) { 
+				show_debug_message("hit!");
+			}
+			break;
+	
 		case "kahmji":
 			if (has_been_warned) {
 				// do some shite
@@ -11,7 +21,7 @@ switch (text_id) {
 							sprite_index = spr_kahmji;
 							npc_setUp_completed = true;
 						}
-						if (position_meeting(mouse_x, mouse_y, id) and global.playerState == PLAYER_STATE.NO_INVENTORY and has_been_clicked) { 
+						if (position_meeting(mouse_x, mouse_y, id) and global.playerState == PLAYER_STATE.NAVIGATING_WORLD and has_been_clicked) { 
 							sprite_index = spr_kahmji_disappear;
 							image_index = 0;
 							animation_still_playing = true;
@@ -115,7 +125,12 @@ switch (text_id) {
 			
 		case "farley":
 			if (has_been_warned) {
-				// do something
+				if (image_index >= 20 and animation_still_playing) {
+					image_speed = 0;
+					image_index = 20;
+					global.playerState = PLAYER_STATE.NAVIGATING_WORLD;	
+					animation_still_playing = false;
+				}
 			} else {
 				if (!npc_setUp_completed) {
 					sprite_index = spr_farley_first_meeting;
@@ -132,6 +147,11 @@ switch (text_id) {
 							}
 						}
 						has_been_warned = true;
+						sprite_index = spr_farley_warned;
+						image_index = 0;
+						animation_still_playing = true;
+						can_accept_input = false;
+						global.playerState = PLAYER_STATE.NOT_ACCEPTING_INPUT;
 					} else {
 						sprite_index = spr_farley_access_denied;
 						image_index = 0;
@@ -144,12 +164,26 @@ switch (text_id) {
 					
 				}
 				
-				if (image_index >= 15 and animation_still_playing) {
+				if (image_index >= 15 and animation_still_playing and !has_been_warned) {
 					sprite_index = spr_farley_first_meeting;
 					global.playerState = PLAYER_STATE.NAVIGATING_WORLD;	
 					animation_still_playing = false;
 				}
 			}
+			break;
+			
+		case "sin":
+			if (!npc_setUp_completed) {
+				sprite_index = spr_sin_idle;
+				npc_setUp_completed = true;
+			}
+			
+			if (position_meeting(mouse_x, mouse_y, id) and global.playerState == PLAYER_STATE.NAVIGATING_WORLD and has_been_clicked) {
+				with (obj_player) {
+					power_acquired = true;
+				}
+			}
+			break;
 		
 		default: 
 			break;

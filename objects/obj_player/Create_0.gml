@@ -18,7 +18,11 @@ depth = -9999
 window_set_cursor(cr_none);
 cursor_sprite = spr_cursor_pointer;
 
-// conditionals
+power_acquired = false;
+power_timer = 0;
+power_interval = 3.0; // seconds
+can_use_power = false;
+
 can_accept_input = true;
 
 current_item_equipped = noone;

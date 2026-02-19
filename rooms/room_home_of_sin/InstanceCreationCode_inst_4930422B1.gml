@@ -1,1 +1,1 @@
-scr_set_target_room(room_oppressive_outskirts);
+scr_set_target_room(room_a_home);

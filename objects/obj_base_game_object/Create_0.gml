@@ -14,6 +14,8 @@ progression_need_satisfied = false;
 
 has_been_clicked = false;
 
+has_been_marked_for_death = false;
+
 // check if can enter door
 is_unlocked = true;
 // info if game object is a door

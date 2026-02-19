@@ -26,6 +26,7 @@ function __input_config_verbs()
 			action_left: [input_binding_key(ord("K"))],
 			action_right: [input_binding_key(vk_semicolon)],
 			inventory: [input_binding_key(vk_tab)],
+			charge_power: [input_binding_key(vk_space)],
 			
             accept:  input_binding_key(vk_space),
             cancel:  input_binding_key(vk_backspace),

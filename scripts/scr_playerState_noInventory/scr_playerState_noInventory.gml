@@ -1,4 +1,10 @@
 function scr_playerState_noInventory(){
+		if (room == room_testing) {
+			global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
+			obj_player.power_acquired = true;
+			obj_player.can_use_power = true;
+		}
+		
 		if (mouse_check_button_pressed(mb_left)) { 
 			var _objInst = instance_position(mouse_x, mouse_y, all);
 			if (_objInst != noone) {

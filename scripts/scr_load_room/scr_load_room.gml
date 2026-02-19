@@ -71,6 +71,7 @@ function scr_load_room(){
 			_inst.image_index = _roomStruct.npcData[i].image_index;
 			_inst.current_local_stage_num = _roomStruct.npcData[i].current_stage_num;
 			_inst.interaction_count = _roomStruct.npcData[i].interaction_count;
+			_inst.has_been_warned = _roomStruct.npcData[i].has_been_warned;
 		}
 	
 		
