@@ -9,6 +9,14 @@ switch (global.playerState) {
 	case PLAYER_STATE.NO_INVENTORY: scr_playerState_noInventory(); break;
 }
 
+// Remove expired power lines
+for (var i = array_length(power_line_to_draw) - 1; i >= 0; i--) {
+	if (current_time > power_line_to_draw[i][2]) {
+		array_delete(power_line_to_draw, i, 1);
+		animate_power_line = false;
+	}
+}
+
 /*
 switch (global.screenState) {
 	case SCREEN_STATE.STATIONARY: scr_screenState_stationary(); break;	

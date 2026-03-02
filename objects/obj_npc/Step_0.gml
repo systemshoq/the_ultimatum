@@ -3,11 +3,43 @@
 switch (text_id) {
 		case "kahmji_test":
 			if (!npc_setUp_completed) {
-				sprite_index = spr_kahmji;
+				sprite_index = spr_kahmji_back_and_forth;
 				npc_setUp_completed = true;
 			}
-			if (has_been_marked_for_death) { 
-				show_debug_message("hit!");
+			if (has_been_marked_for_death and !is_dying) {
+				image_speed = 0
+				movement_speed = movement_speed / 5;
+				
+				is_dying = true;
+			}
+			if (is_dying) {
+				if (image_alpha - 0.03 > 0) {
+					image_alpha -= 0.03;
+				} else {
+					instance_destroy();
+				}	
+			}
+			
+			switch (movement_direction) {
+				case DIRECTION.MV_RIGHT:
+					if ( x + movement_speed < camera_get_view_width(view_camera[0])) {
+						
+						x += movement_speed;
+					} else {
+						movement_direction = DIRECTION.MV_LEFT;
+					}
+					break;
+					
+				case DIRECTION.MV_LEFT:
+					if (x - 10 > 0) {
+						x -= movement_speed;
+					} else {
+						movement_direction = DIRECTION.MV_RIGHT;	
+					}
+					break;
+					
+				default:
+					break;
 			}
 			break;
 	
@@ -21,7 +53,7 @@ switch (text_id) {
 							sprite_index = spr_kahmji;
 							npc_setUp_completed = true;
 						}
-						if (position_meeting(mouse_x, mouse_y, id) and global.playerState == PLAYER_STATE.NAVIGATING_WORLD and has_been_clicked) { 
+						if (position_meeting(mouse_x, mouse_y, id) and global.playerState == PLAYER_STATE.NO_INVENTORY and has_been_clicked) { 
 							sprite_index = spr_kahmji_disappear;
 							image_index = 0;
 							animation_still_playing = true;
@@ -31,7 +63,6 @@ switch (text_id) {
 						if (image_index >= 21 and animation_still_playing) {
 							image_speed = 0;
 							animation_still_playing = false;
-							//global.gameProgress.current_stage_num++;
 							global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 							progression_need_satisfied = true;
 							npc_setUp_completed = false;
@@ -146,6 +177,8 @@ switch (text_id) {
 								door_is_locked = false;	
 							}
 						}
+						obj_player.current_item_equipped = noone;
+						cursor_sprite = spr_cursor_pointer;
 						has_been_warned = true;
 						sprite_index = spr_farley_warned;
 						image_index = 0;

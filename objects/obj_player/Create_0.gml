@@ -18,9 +18,13 @@ depth = -9999
 window_set_cursor(cr_none);
 cursor_sprite = spr_cursor_pointer;
 
+power_line_to_draw = [];
 power_acquired = false;
 power_timer = 0;
 power_interval = 3.0; // seconds
+power_origin_x = camera_get_view_width(view_camera[0]) / 2;
+power_origin_y = camera_get_view_height(view_camera[0]) / 2;
+animate_power_line = false;
 can_use_power = false;
 
 can_accept_input = true;

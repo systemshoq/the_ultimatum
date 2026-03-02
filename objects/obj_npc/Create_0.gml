@@ -1,5 +1,12 @@
 event_inherited();
 
+enum DIRECTION {
+	MV_RIGHT,
+	MV_LEFT,
+	MV_UP,
+	MV_DOWN,
+}
+
 is_giving_vox = false;
 time_between_vox = 0;
 
@@ -22,3 +29,7 @@ has_been_warned = false;
 
 current_possible_passiveVox = array_create();
 current_possible_activeVox = array_create();
+
+movement_direction = DIRECTION.MV_RIGHT;
+movement_speed = 10;
+	

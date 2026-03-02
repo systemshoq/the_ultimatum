@@ -1,5 +1,15 @@
 function scr_playerState_navigatingWorld(){
 		if (mouse_check_button_pressed(mb_left)) { 
+			
+			var list = ds_list_create();
+			var count = collision_point_list(mouse_x, mouse_y, obj_npc, false, true, list, false);
+			    if (count > 0) {
+			        var inst = list[| 0];
+			        inst.has_been_clicked = true;
+			    } 
+					
+			    ds_list_destroy(list);
+			
 			var _objInst = instance_position(mouse_x, mouse_y, all);
 			if (_objInst != noone) {
 				switch (_objInst.object_index) {
@@ -57,13 +67,16 @@ function scr_playerState_navigatingWorld(){
 			    }
 			    ds_list_destroy(list);
 				
+				var new_line = [mouse_x, mouse_y, current_time + 2000]; // current_time is in milliseconds
+				array_push(power_line_to_draw, new_line);
 				
 				
 				alarm[11] = 5 * game_get_speed(gamespeed_fps);
 			}
 		}
-	} else if (sprite_index != spr_player_default) {
-		sprite_index = spr_player_default;
-	}
+	} 
+	
+	
+	
 	
 }

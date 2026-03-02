@@ -402,3 +402,22 @@ DONE
 	Player now can charge and use the power. Player can hit NPC object with power and NPC has functionality 
 	to react to these hits. Now need to work more on dividing sprite into 25 or more sections and scatter
 	when hit by power. See how many sections can be used to divide sprite before it affects performance.
+	
+	
+=====================================================================================================
+
+3/1/26:
+
+	TODO:
+		Currently implementing bugNet animated background instance. 
+		When Farley gets to certain point in each sprite animation, need it to send broadcast message 
+		that the animated background object will listen for, and open and close accordingly. Open 
+		permanently when Farley has been warned.
+		
+		Need to make art to block off entrance to forest. Needs to make sense that it is blocked off, not like 
+		player could walk around the blockade. Once the player warns Sin and gets the power, they will be prompted 
+		to use it, which will showcase how deathly powerful it is. Then player needs to go and try to use it on
+		Disgusting Bros or the rock. Either will lead to the player using it on the rock and transporting to 3d 
+		world in order to go around the blockade to another magic rock on the other side.
+		This journey into 3D world could have some sort or ramifications. Like affects how others treat you,
+		maybe deteriorates player or some other effect.

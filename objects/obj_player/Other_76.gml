@@ -11,6 +11,10 @@ if event_data[? "event_type"] == "sprite event" // or you can check "sprite even
 			global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 			sprite_index = spr_player_default;
 			break;
+		
+		case "animate_power_line":
+			animate_power_line = true;
+			break;
 
         default:
 			break;
