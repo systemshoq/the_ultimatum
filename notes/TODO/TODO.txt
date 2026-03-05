@@ -421,3 +421,17 @@ DONE
 		world in order to go around the blockade to another magic rock on the other side.
 		This journey into 3D world could have some sort or ramifications. Like affects how others treat you,
 		maybe deteriorates player or some other effect.
+		
+=====================================================================================================
+
+3/5/26:
+	
+	Began implementing obj_puzzle. Works as simple selection puzzle. Need to rework animations. Perhaps just thinner
+	lines. Or maybe 5 clearly divided sections. Can still do vines, but make them distinct sections. As they are now
+	it is a bit difficult to tell what is going on. Need to work in the idea with there also being another NPC in 
+	vine trial room, making the player attempt the puzzle. This character will be shot down after a few clicks in the 
+	puzzle, when Sin shouts to "are you fussin with that ivy again!?"
+	
+	TODO:
+	
+		^ Above, and need to revisit last session's TODO, as that is still outstanding.

@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"Sprites",
-    "path":"folders/Rooms/5.1 Home of Sin/Sprites.yy",
+    "path":"folders/Rooms/5.3 Home of Sin/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

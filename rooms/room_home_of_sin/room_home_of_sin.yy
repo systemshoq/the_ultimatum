@@ -164,8 +164,8 @@
   ],
   "name":"room_home_of_sin",
   "parent":{
-    "name":"5.1 Home of Sin",
-    "path":"folders/Rooms/5.1 Home of Sin.yy",
+    "name":"5.3 Home of Sin",
+    "path":"folders/Rooms/5.3 Home of Sin.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
