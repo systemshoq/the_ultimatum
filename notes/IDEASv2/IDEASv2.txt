@@ -1,0 +1,73 @@
+Potential Story:
+	* This game is repetition of experience. The entire thing gets relived over and over again
+		from start to finish as a form of punishment in Hell
+		
+Constant from start:
+	* When player dies, the Blue Swirl revives them in the previous room. The world reacts to this.
+	NPCs and Foes will react to the return of the player following a revive
+
+1. Begin game in cave
+	*** IF player tries to 'Go Back' in this room, cursor is replaced by the text 
+		'No Turning Back Now'
+	- End goal: Leave Cave
+		- See Key on top of Note
+		- Click, read message and take key. Upon clicking 'Back', player is taken to previous room (Cave)
+		  and also takes the Note with them. 
+		- Use key on door and leave
+		
+2. Emerge
+	- Here the game opens to the current accessible areas:
+		Emerge (starting room w/ 'The Disgusting Brothers'), Forest' Edge, Oppresive Outskirts,
+		A Home
+	- at Forest' Edge there is an obvious path forward, but it is blocked 
+	- at A Home, player uses Warning on Farley as persuasion to be let in
+	- player meets Fellow in Wheelchair, cup game trial ensues:
+		*** IF player attemps to show Fellow the Warning:
+				- Fellow laughs and says "Get that out my face, I don't read" (in foolish British accent)
+		- object is placed under a cup, and they are shuffled. Player must choose correct cup
+		- game is played unfairly after first easy round, Fellow gets agitated, and Sin shouts for them to 
+		  quit fussing
+	- player continues forward and meets Sin
+		- player shows Sin the warning, and Sin freaks out. Notices that player has nothing to defend 
+		themselves with. Tells player to grab a spellbook off the table and crack it open. Specifically
+		says "Make sure you don't grab the Blue one"
+		- no matter which of the 2 the player grabs, some gag will happen so that the book they chose turns
+		out to be the blue one 
+			> Chooses Blue: the actual incorrect choice
+			> Chooses Red: turns out both books have paper book covers that are the opposite of each other
+			  (Blue book has red book cover, etc)
+			> Chooses Green: the books are so old, this one is actually the Blue book and it just had moss 
+			growing on it. The blue one is Green actually, but is covered in so much dust it looks Blue
+		- player has overwhelming power, must be taught the gravity of this situation
+		- Sin takes player to Forest Blockade and explains power in all it's powerfulness and tells player
+		test it out on the blockade.
+		- Acknowledges that the block is useless and that it could just be walked around. Villagers
+		put it up thinking they did something. Outsiders chose to stay out. Don't want to be where they 
+		aren't wanted.
+			**** If player attempts to go around in another playthrough inner monologue 
+		- Sin won't allow player to walk around it now, since they need to learn just how powerful this is
+		- Player clears blockade and Sin emphasizes that this power can be used whenever the player chooses,
+		even in a 'Quick Happening In-Time Event' and that they need to be mindful of the consequences. 
+		- Sin, Farley, and Fellow all leave to the safety of the Mountain (they disappear or they travel
+		on some flying creature)
+
+3. Forest (In the style of Dark Cloud's Wise Owl Forest, has forest hallways and then rooms of interest)
+	- New set of rooms now available for exploration. Area begins in room that is a 4 way intersection
+		> Left: 
+			- Leads to water source area with minecart and tracks, accompanied by Miners trying
+			to use the minecart and rails
+			- Water source can be clicked and Dark Cloud sound plays when Toan walks into water source
+			- The Miners are in need of some High Temp Grease so that they can repack the wheel bearings
+			on their minecart and get back to the mines.
+				> Player must acquire the High Temp Grease from fighting Adversarial Beings on the
+				other side of the forest
+		> Straight Ahead: 
+			- Leads to Village Sign area, which includes Tree House and Village Gate
+			- First encounter with an NPC that player could use power on. NPC is frightened and hides
+			behind warning sign.  
+		> Right:
+			- Leads to two rooms where player can use powers on Adversarial Beings in search of 
+			loot (High Temp Grease)
+		> Behind:
+			- Leads back to Forest's Edge room
+		

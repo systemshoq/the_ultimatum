@@ -2,6 +2,7 @@ if (total_puzzle_bar_movements > 5) {
 	
 }	
 for (var i = 0; i <= 4; i++) {
+	if (i % 2 == 0) {
 	var _inst = puzzle_bars_array[i];
 	if (_inst.button_just_pressed) {
 		total_puzzle_bar_movements++;
@@ -42,5 +43,6 @@ for (var i = 0; i <= 4; i++) {
 				y = -sprite_height / 2;
 			}
 		}
+	}
 	}
 }
