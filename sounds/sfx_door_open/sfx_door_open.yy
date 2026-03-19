@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"sfx_door_open",
   "parent":{
-    "name":"SFX",
-    "path":"folders/Sounds/SFX.yy",
+    "name":"Misc. Sounds",
+    "path":"folders/Sounds/SFX/Misc. Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

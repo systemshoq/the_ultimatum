@@ -12,15 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"6b901a0a-ecc5-4431-892e-9c025e42e175","name":"6b901a0a-ecc5-4431-892e-9c025e42e175","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9de55f5b-5b00-4236-86f2-a6a95f4977ac","name":"9de55f5b-5b00-4236-86f2-a6a95f4977ac","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":768,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"a1405461-bc2e-4cbe-abee-42a402ff53ba","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"a1405461-bc2e-4cbe-abee-42a402ff53ba","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"5118fe29-29c0-41b5-a349-966b2454ee3f","blendMode":0,"displayName":"default","isLocked":false,"name":"5118fe29-29c0-41b5-a349-966b2454ee3f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"a5e2df76-911c-4920-bdb8-3054290a2a3d","blendMode":0,"displayName":"default","isLocked":false,"name":"a5e2df76-911c-4920-bdb8-3054290a2a3d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_area_jungles_edge",
   "nineSlice":null,
@@ -70,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6b901a0a-ecc5-4431-892e-9c025e42e175","path":"sprites/spr_area_jungles_edge/spr_area_jungles_edge.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"9328f4fa-edb3-4b70-8646-2be1de48252a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9de55f5b-5b00-4236-86f2-a6a95f4977ac","path":"sprites/spr_area_jungles_edge/spr_area_jungles_edge.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"67e3fc70-cf04-45a1-af75-5c9c6dea29f0","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

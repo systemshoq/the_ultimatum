@@ -30,6 +30,8 @@ has_been_warned = false;
 current_possible_passiveVox = array_create();
 current_possible_activeVox = array_create();
 
+current_playing_sfx = noone;
+
 movement_direction = DIRECTION.MV_RIGHT;
 movement_speed = 10;
 	

@@ -7,10 +7,10 @@
   },
   "bitDepth":1,
   "channelFormat":0,
-  "compression":0,
+  "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":43.96948,
+  "duration":5.4961905,
   "exportDir":"",
   "name":"music_a_real_shiver_far",
   "parent":{

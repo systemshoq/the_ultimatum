@@ -1,0 +1,38 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"ts_area_foreboding_hallway_open",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"ts_area_foreboding_hallway_open",
+  "out_columns":55,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"5.1 Foreboding Hallway",
+    "path":"folders/Rooms/5.1 Foreboding Hallway.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_area_foreboding_hallway_open",
+    "path":"sprites/spr_area_foreboding_hallway_open/spr_area_foreboding_hallway_open.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":3072,
+}

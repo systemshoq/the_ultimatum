@@ -10,9 +10,21 @@ Constant from start:
 	*** IF player tries to 'Go Back' in this room, cursor is replaced by the text 
 		'No Turning Back Now'
 	- End goal: Leave Cave
-		- See Key on top of Note
+		- See Key on top of Note that is written in PURPLE INK
+		**** NOTE needs to be rewritten to include that player should seek help at the home on the
+			outskirts of the forest, so that player knows to go to house and gain access to get help.
+			As well, the note should still say at the end to warn the others, or get to mountain as 
+			quickly as possible. 
+			Still working out story:
+				-Maybe note just demands that player goes to Sin for help and doesn't mention to warn the others. 
+				-Sin could be the one to urge the player that they should warn as many people as possible before 
+				the floods come. Maybe work in game timer? Must do everything you want before flood arrives. I don't
+				like this idea at the moment, but might revisit. 
+			
+			
 		- Click, read message and take key. Upon clicking 'Back', player is taken to previous room (Cave)
-		  and also takes the Note with them. 
+		  and also takes the Note with them. Maybe show a simple animation showing player now holding
+		  the note
 		- Use key on door and leave
 		
 2. Emerge
@@ -31,7 +43,7 @@ Constant from start:
 		- player shows Sin the warning, and Sin freaks out. Notices that player has nothing to defend 
 		themselves with. Tells player to grab a spellbook off the table and crack it open. Specifically
 		says "Make sure you don't grab the Blue one"
-		- no matter which of the 2 the player grabs, some gag will happen so that the book they chose turns
+		- no matter which of the 3 the player grabs, some gag will happen so that the book they chose turns
 		out to be the blue one 
 			> Chooses Blue: the actual incorrect choice
 			> Chooses Red: turns out both books have paper book covers that are the opposite of each other
@@ -44,7 +56,9 @@ Constant from start:
 		- Acknowledges that the block is useless and that it could just be walked around. Villagers
 		put it up thinking they did something. Outsiders chose to stay out. Don't want to be where they 
 		aren't wanted.
-			**** If player attempts to go around in another playthrough inner monologue 
+			**** If player attempts to go around in another playthrough (aka Before Sin give power),
+			**** FOR NOW maybe just a textbox saying the way forward seems impassable.
+			
 		- Sin won't allow player to walk around it now, since they need to learn just how powerful this is
 		- Player clears blockade and Sin emphasizes that this power can be used whenever the player chooses,
 		even in a 'Quick Happening In-Time Event' and that they need to be mindful of the consequences. 
@@ -54,13 +68,15 @@ Constant from start:
 3. Forest (In the style of Dark Cloud's Wise Owl Forest, has forest hallways and then rooms of interest)
 	- New set of rooms now available for exploration. Area begins in room that is a 4 way intersection
 		> Left: 
-			- Leads to water source area with minecart and tracks, accompanied by Miners trying
-			to use the minecart and rails
+			- Leads to water source (oasis like Dark Cloud) area with minecart and tracks, accompanied 
+			by Miners trying to use the minecart and rails
 			- Water source can be clicked and Dark Cloud sound plays when Toan walks into water source
 			- The Miners are in need of some High Temp Grease so that they can repack the wheel bearings
 			on their minecart and get back to the mines.
 				> Player must acquire the High Temp Grease from fighting Adversarial Beings on the
 				other side of the forest
+			**** If player shows them the warning, they acknowledge and thank player for the warning,
+				and emphasize that they need to get their minecart working again ASAP
 		> Straight Ahead: 
 			- Leads to Village Sign area, which includes Tree House and Village Gate
 			- First encounter with an NPC that player could use power on. NPC is frightened and hides

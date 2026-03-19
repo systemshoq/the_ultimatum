@@ -7,10 +7,10 @@
   },
   "bitDepth":1,
   "channelFormat":0,
-  "compression":0,
+  "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":43.96948,
+  "duration":28.854965,
   "exportDir":"",
   "name":"music_a_real_shiver_close",
   "parent":{

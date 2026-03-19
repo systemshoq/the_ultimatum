@@ -118,8 +118,7 @@ switch (text_id) {
 									}
 									if (time_between_vox > 0) {
 										time_between_vox -= delta_time / 1000000;
-									}
-									if (time_between_vox <= 0) {
+									} else if (time_between_vox <= 0) {
 										is_giving_vox = false;
 										time_between_vox = 0;
 									}
@@ -173,19 +172,19 @@ switch (text_id) {
 					
 					if (obj_player.current_item_equipped == obj_itemManager.item_list."Warning") { 
 						with (obj_entrance) {
-							if (door_is_locked) {
-								door_is_locked = false;	
-							}
+							door_is_locked = false;	
 						}
 						obj_player.current_item_equipped = noone;
 						cursor_sprite = spr_cursor_pointer;
 						has_been_warned = true;
+						current_playing_sfx = audio_play_sound(global.sfx_database.farley.warned, 1, false);
 						sprite_index = spr_farley_warned;
 						image_index = 0;
 						animation_still_playing = true;
 						can_accept_input = false;
 						global.playerState = PLAYER_STATE.NOT_ACCEPTING_INPUT;
 					} else {
+						current_playing_sfx = audio_play_sound(global.sfx_database.farley.denial_sfx[irandom(3)], 1, false);
 						sprite_index = spr_farley_access_denied;
 						image_index = 0;
 						animation_still_playing = true;
@@ -197,10 +196,11 @@ switch (text_id) {
 					
 				}
 				
-				if (image_index >= 15 and animation_still_playing and !has_been_warned) {
+				if (image_index >= 30 and animation_still_playing and !has_been_warned) {
 					sprite_index = spr_farley_first_meeting;
 					global.playerState = PLAYER_STATE.NAVIGATING_WORLD;	
 					animation_still_playing = false;
+					audio_stop_sound(current_playing_sfx);
 				}
 			}
 			break;

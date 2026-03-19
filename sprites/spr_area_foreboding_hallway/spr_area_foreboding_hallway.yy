@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"a9a4e97b-8cd9-4365-8e85-ae7f3e7e3698","name":"a9a4e97b-8cd9-4365-8e85-ae7f3e7e3698","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ab41db63-4c09-4f69-99f7-190a5ce10a35","name":"ab41db63-4c09-4f69-99f7-190a5ce10a35","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":768,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"60e0fca9-9672-4de3-ac84-f7e0d66a24da","blendMode":0,"displayName":"default","isLocked":false,"name":"60e0fca9-9672-4de3-ac84-f7e0d66a24da","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"c9ec0178-ceb2-445d-8bb9-f276ed16d538","blendMode":0,"displayName":"default","isLocked":false,"name":"c9ec0178-ceb2-445d-8bb9-f276ed16d538","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_area_foreboding_hallway",
   "nineSlice":null,
@@ -59,7 +59,7 @@
     },
     "name":"spr_area_foreboding_hallway",
     "playback":1,
-    "playbackSpeed":30.0,
+    "playbackSpeed":1.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a9a4e97b-8cd9-4365-8e85-ae7f3e7e3698","path":"sprites/spr_area_foreboding_hallway/spr_area_foreboding_hallway.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"6c7de164-2fad-495b-b5e7-6a0a1be0bb0f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ab41db63-4c09-4f69-99f7-190a5ce10a35","path":"sprites/spr_area_foreboding_hallway/spr_area_foreboding_hallway.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"596d510d-3b0c-4c8a-be4c-907ca85d6ecb","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

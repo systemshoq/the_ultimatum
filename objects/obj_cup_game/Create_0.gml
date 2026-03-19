@@ -1,0 +1,1 @@
+array_of_cups = array_create(3);

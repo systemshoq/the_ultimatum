@@ -435,3 +435,15 @@ DONE
 	TODO:
 	
 		^ Above, and need to revisit last session's TODO, as that is still outstanding.
+		
+=====================================================================================================
+
+3/9/26:
+	
+	TODO:
+		
+		* Reread 'IDEASv2'
+		* Continue writing for section 3. Forest
+		* Once this section is finished as far as writing is concerned, begin implementation.
+		****	1 The end of this section could be used for a full Demo. Upon going out, song 'Beauty' will
+		play, fade out, and that ends the demo.

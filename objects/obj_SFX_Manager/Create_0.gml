@@ -12,4 +12,14 @@ global.sfx_database = {
 	paper_tear : sfx_paper_tear,
 	good_find : sfx_good_find,
 	
+	farley : {
+		denial_sfx : [sfx_farley_deny_1, 
+				   sfx_farley_deny_2, 
+				   sfx_farley_deny_3,
+				   sfx_farley_deny_4],
+		warned : sfx_farley_warned,
+	},
+	
+	
+	
 }
