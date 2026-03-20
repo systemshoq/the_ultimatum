@@ -51,10 +51,12 @@ switch (text_id) {
 					case 0: 
 						if (!npc_setUp_completed) {
 							sprite_index = spr_kahmji;
+							audio_play_sound(global.sfx_database.kahmji.writing, 1, true);
 							npc_setUp_completed = true;
 						}
 						if (position_meeting(mouse_x, mouse_y, id) and global.playerState == PLAYER_STATE.NO_INVENTORY and has_been_clicked) { 
 							sprite_index = spr_kahmji_disappear;
+							audio_stop_sound(global.sfx_database.kahmji.writing);
 							image_index = 0;
 							animation_still_playing = true;
 							can_accept_input = false;

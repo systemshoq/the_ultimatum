@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_kahmji_pen_drop",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.25,
+  "exportDir":"",
+  "name":"sfx_kahmji_pen_drop",
+  "parent":{
+    "name":"Kahmji",
+    "path":"folders/Sounds/SFX/Kahmji.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_kahmji_pen_drop.wav",
+  "volume":1.0,
+}

@@ -7,10 +7,10 @@
   },
   "bitDepth":1,
   "channelFormat":0,
-  "compression":0,
+  "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.68750566,
+  "duration":0.5,
   "exportDir":"",
   "name":"sfx_exit_inventory",
   "parent":{
