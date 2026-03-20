@@ -447,3 +447,27 @@ DONE
 		* Once this section is finished as far as writing is concerned, begin implementation.
 		****	1 The end of this section could be used for a full Demo. Upon going out, song 'Beauty' will
 		play, fade out, and that ends the demo.
+		
+=====================================================================================================
+
+3/19/26:
+
+	First room is almost complete.
+	
+	TODO:
+		
+		* Revisit Warning note and nail down the following:
+			- what it says
+			- how it is written
+			- sounds and animations associated with viewing the note for first time,
+			taking note off wall and adding it to inventory, showing that player,
+			took note with them
+		* Comb through scene and see if anywhere else to add sounds.
+		* When moving on to outside areas, start implementing systems for nature sounds:
+			- wind
+			- foliage in wind
+			- animal sounds
+		* Stay focused and also explore where to add details:
+			- animated backgrounds
+			- little animated things happening in each room
+			- corresponding sounds for each, if it fits the happening
