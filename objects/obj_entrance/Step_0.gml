@@ -22,7 +22,6 @@ if (init_unlock and door_is_locked) {
 		default:
 			break
 	}
-	
 }
 	
 if (mouse_check_button_pressed(mb_left) 

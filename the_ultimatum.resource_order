@@ -505,6 +505,7 @@
     {"name":"spr_player_default","order":7,"path":"sprites/spr_player_default/spr_player_default.yy",},
     {"name":"spr_player_shortArms","order":10,"path":"sprites/spr_player_shortArms/spr_player_shortArms.yy",},
     {"name":"spr_player_using_power","order":12,"path":"sprites/spr_player_using_power/spr_player_using_power.yy",},
+    {"name":"spr_player_warning_acquired","order":13,"path":"sprites/spr_player_warning_acquired/spr_player_warning_acquired.yy",},
     {"name":"spr_screen_transition","order":3,"path":"sprites/spr_screen_transition/spr_screen_transition.yy",},
     {"name":"spr_sin_power_transfer","order":3,"path":"sprites/spr_sin_power_transfer/spr_sin_power_transfer.yy",},
     {"name":"spr_sin_warned","order":2,"path":"sprites/spr_sin_warned/spr_sin_warned.yy",},

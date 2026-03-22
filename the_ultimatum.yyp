@@ -624,6 +624,7 @@
     {"id":{"name":"spr_player_default","path":"sprites/spr_player_default/spr_player_default.yy",},},
     {"id":{"name":"spr_player_shortArms","path":"sprites/spr_player_shortArms/spr_player_shortArms.yy",},},
     {"id":{"name":"spr_player_using_power","path":"sprites/spr_player_using_power/spr_player_using_power.yy",},},
+    {"id":{"name":"spr_player_warning_acquired","path":"sprites/spr_player_warning_acquired/spr_player_warning_acquired.yy",},},
     {"id":{"name":"spr_puzzle_bar","path":"sprites/spr_puzzle_bar/spr_puzzle_bar.yy",},},
     {"id":{"name":"spr_screen_transition","path":"sprites/spr_screen_transition/spr_screen_transition.yy",},},
     {"id":{"name":"spr_sin_idle","path":"sprites/spr_sin_idle/spr_sin_idle.yy",},},
