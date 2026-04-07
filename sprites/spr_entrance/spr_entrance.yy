@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Entrance Object",
-    "path":"folders/Base Game Object/Objects/Entrance Object.yy",
+    "name":"Sprites",
+    "path":"folders/Base Game Object/Objects/Entrance Object/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

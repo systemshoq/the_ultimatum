@@ -28,8 +28,11 @@ animate_power_line = false;
 can_use_power = false;
 
 can_accept_input = true;
+can_access_inventory = false;
 
 current_item_equipped = noone;
+
+current_sequence = noone;
 
 current_local_stage_num = 0;
 
@@ -43,7 +46,7 @@ list_of_rooms_visited = ds_list_create();
 is_experiencing_for_the_first_time = false;
 
 //global variables defined
-global.playerState = PLAYER_STATE.NO_INVENTORY;
+global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 global.screenState = SCREEN_STATE.STATIONARY;
 global.player_health = health_base;
 global.previous_room = noone;

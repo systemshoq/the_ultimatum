@@ -10,3 +10,5 @@ enum TRANSITION_TYPE {
 	GOING_BETWEEN_ROOMS,
 	
 }
+
+can_accept_input = false;

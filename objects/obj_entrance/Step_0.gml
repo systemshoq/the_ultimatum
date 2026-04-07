@@ -27,13 +27,12 @@ if (init_unlock and door_is_locked) {
 if (mouse_check_button_pressed(mb_left) 
 	and position_meeting(mouse_x, mouse_y, id) 
 	and global.playerState != PLAYER_STATE.NOT_ACCEPTING_INPUT
-	and global.playerState != PLAYER_STATE.NO_INVENTORY) { 
+	and can_accept_input) { 
 		if (!door_is_locked) {
 			global.active_currentTransitionType = TRANSITION_TYPE.GOING_BETWEEN_ROOMS;
 			global.isPerformingTransition = true;
 			var _playerInst = instance_find(obj_player, 0);
 			_playerInst.current_item_equipped = noone;
-			cursor_sprite = spr_cursor_pointer;
 			
 			if (room == room_hanging_note and obj_itemManager.item_list."Key".acquired) {
 				obj_SFX_Manager.play_sfx(global.sfx_database.misc.paper_tear, 1, false);

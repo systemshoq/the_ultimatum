@@ -1,4 +1,19 @@
 function scr_playerState_navigatingWorld(){
+	
+	if (current_item_equipped != noone) {
+		
+	} else {
+		var _objInst = instance_position(mouse_x, mouse_y, obj_base_game_object);
+		if (_objInst != noone and _objInst.can_accept_input) {
+			if (cursor_sprite != spr_cursor_interact) {
+				cursor_sprite = spr_cursor_interact;
+			}
+		} else {
+			cursor_sprite = spr_cursor_pointer;	
+		}
+	}
+	
+	
 		if (mouse_check_button_pressed(mb_left)) { 
 			
 			var list = ds_list_create();
@@ -14,12 +29,17 @@ function scr_playerState_navigatingWorld(){
 			if (_objInst != noone) {
 				switch (_objInst.object_index) {
 					case obj_entrance:
-						if (current_item_equipped == obj_itemManager.item_list."Key") {
-							_objInst.init_unlock = true;
-							current_item_equipped.hasBeenUsed = true;
-							current_item_equipped = noone;
-							cursor_sprite = spr_cursor_pointer;
+						if (_objInst.door_is_locked) {					
+							if (current_item_equipped == obj_itemManager.item_list."Key") {
+								_objInst.init_unlock = true;
+								current_item_equipped.hasBeenUsed = true;
+								current_item_equipped = noone;
+								cursor_sprite = spr_cursor_pointer;
+							} else {
+								
+							}
 						}
+						
 						break;
 						
 					case obj_item:
@@ -39,7 +59,7 @@ function scr_playerState_navigatingWorld(){
 	
 
 
-	if (input_check_pressed("inventory")) {
+	if (input_check_pressed("inventory") and can_access_inventory) {
 		obj_SFX_Manager.play_sfx(global.sfx_database.misc.enter_inventory, 1, false);
 		global.previous_room = room;
 		global.playerState = PLAYER_STATE.NAVIGATING_INVENTORY;

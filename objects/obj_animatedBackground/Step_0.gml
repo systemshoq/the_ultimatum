@@ -8,7 +8,7 @@ switch (sprite_index) {
 			for (var j = 0; j <= 4; j++) {	
 				if (global.inventory_options[i, j] == undefined) {
 					// do nothing
-				} else if (global.inventory_options[i, j].sprite == spr_house_key) {
+				} else if (global.inventory_options[i, j].sprite == spr_house_key_large) {
 					instance_destroy();
 				}
 			}

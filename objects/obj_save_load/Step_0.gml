@@ -16,7 +16,9 @@ switch (global.gameProgress.current_stage_num) {
 		//
 		
 		if (!global.gameProgress.chapter_setUp_completed) {
-			global.playerState = PLAYER_STATE.NO_INVENTORY;
+			//set up code 
+			
+			
 			global.gameProgress.chapter_setUp_completed = true;
 		}
 		

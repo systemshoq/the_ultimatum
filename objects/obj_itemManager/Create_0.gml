@@ -48,7 +48,7 @@ item_list = {
 		"It's gotta open something crazy important",
 		"Why was it locked from the inside?",
 		false,
-		spr_house_key,
+		spr_house_key_large,
 		false,
 		5,
 		0,

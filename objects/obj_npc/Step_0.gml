@@ -54,20 +54,29 @@ switch (text_id) {
 							audio_play_sound(global.sfx_database.kahmji.writing, 1, true);
 							npc_setUp_completed = true;
 						}
-						if (position_meeting(mouse_x, mouse_y, id) and global.playerState == PLAYER_STATE.NO_INVENTORY and has_been_clicked) { 
+						if (position_meeting(mouse_x, mouse_y, id) and has_been_clicked) { 
 							sprite_index = spr_kahmji_disappear;
 							audio_stop_sound(global.sfx_database.kahmji.writing);
 							image_index = 0;
 							animation_still_playing = true;
 							can_accept_input = false;
+							has_been_clicked = false;
 							global.playerState = PLAYER_STATE.NOT_ACCEPTING_INPUT;
 						}
+						
 						if (image_index >= 21 and animation_still_playing) {
+							with (obj_entrance) {
+								if (target_room == room_hanging_note or target_room == room_emerge) {
+									can_accept_input = true;
+								}
+							}
 							image_speed = 0;
 							animation_still_playing = false;
 							global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 							progression_need_satisfied = true;
 							npc_setUp_completed = false;
+							can_accept_input = false;
+							
 						}
 						break;
 					
