@@ -1,16 +1,16 @@
 {
   "$GMObject":"",
-  "%Name":"obj_cursor",
+  "%Name":"obj_Cursor_Manager",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_cursor",
+  "name":"obj_Cursor_Manager",
   "overriddenProperties":[],
   "parent":{
-    "name":"Cursor Object",
-    "path":"folders/Cursor Object.yy",
+    "name":"Cursor Management",
+    "path":"folders/Cursor Management.yy",
   },
   "parentObjectId":null,
   "persistent":true,

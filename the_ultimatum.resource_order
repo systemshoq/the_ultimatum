@@ -17,7 +17,7 @@
     {"name":"Screen Transitions","order":1,"path":"folders/Base Game Object/Objects/Screen Transitions.yy",},
     {"name":"Scripts","order":5,"path":"folders/Base Game Object/Scripts.yy",},
     {"name":"Sprites","order":6,"path":"folders/Base Game Object/Sprites.yy",},
-    {"name":"Cursor Object","order":31,"path":"folders/Cursor Object.yy",},
+    {"name":"Cursor Management","order":31,"path":"folders/Cursor Management.yy",},
     {"name":"Hot Bar UI","order":27,"path":"folders/Hot Bar UI.yy",},
     {"name":"Input","order":17,"path":"folders/Input.yy",},
     {"name":"Classes","order":1,"path":"folders/Input/(System)/Classes.yy",},

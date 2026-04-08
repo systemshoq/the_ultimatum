@@ -38,5 +38,5 @@
     "path":"sprites/spr_entrance/spr_entrance.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

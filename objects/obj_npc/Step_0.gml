@@ -1,5 +1,5 @@
 //show_debug_message(global.gameProgress.current_stage_num);
-
+event_inherited();
 switch (text_id) {
 		case "kahmji_test":
 			if (!npc_setUp_completed) {
@@ -186,7 +186,7 @@ switch (text_id) {
 							door_is_locked = false;	
 						}
 						obj_player.current_item_equipped = noone;
-						cursor_sprite = spr_cursor_pointer;
+						//cursor_sprite = spr_cursor_pointer;
 						has_been_warned = true;
 						current_playing_sfx = audio_play_sound(global.sfx_database.farley.warned, 1, false);
 						sprite_index = spr_farley_warned;

@@ -3,14 +3,26 @@ function scr_playerState_navigatingWorld(){
 	if (current_item_equipped != noone) {
 		
 	} else {
+		/*
+		with (obj_base_game_object) {
+			if (player_is_hovering_over_me and can_accept_input) {
+				cursor_sprite = spr_cursor_interact;
+			} else {
+				cursor_sprite = spr_cursor_pointer;	
+			}
+		}
+		
+		
 		var _objInst = instance_position(mouse_x, mouse_y, obj_base_game_object);
 		if (_objInst != noone and _objInst.can_accept_input) {
 			if (cursor_sprite != spr_cursor_interact) {
 				cursor_sprite = spr_cursor_interact;
+				show_debug_message(string(_objInst));
 			}
 		} else {
 			cursor_sprite = spr_cursor_pointer;	
 		}
+		*/
 	}
 	
 	
@@ -34,7 +46,7 @@ function scr_playerState_navigatingWorld(){
 								_objInst.init_unlock = true;
 								current_item_equipped.hasBeenUsed = true;
 								current_item_equipped = noone;
-								cursor_sprite = spr_cursor_pointer;
+								//cursor_sprite = spr_cursor_pointer;
 							} else {
 								
 							}
@@ -65,7 +77,7 @@ function scr_playerState_navigatingWorld(){
 		global.playerState = PLAYER_STATE.NAVIGATING_INVENTORY;
 		obj_player.visible = false;
 		current_item_equipped = noone;
-		cursor_sprite = spr_cursor_pointer;
+		//cursor_sprite = spr_cursor_pointer;
 		room_goto(room_inventoryScreen);
 	}
 	

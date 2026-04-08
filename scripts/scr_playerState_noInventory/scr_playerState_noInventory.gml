@@ -1,4 +1,5 @@
 function scr_playerState_noInventory(){
+	game_end();
 		if (room == room_testing) {
 			global.playerState = PLAYER_STATE.NAVIGATING_WORLD;
 			obj_player.power_acquired = true;
@@ -13,7 +14,7 @@ function scr_playerState_noInventory(){
 							_objInst.init_unlock = true;
 							current_item_equipped.hasBeenUsed = true;
 							current_item_equipped = noone;
-							cursor_sprite = spr_cursor_pointer;
+							//cursor_sprite = spr_cursor_pointer;
 						}
 						break;
 						

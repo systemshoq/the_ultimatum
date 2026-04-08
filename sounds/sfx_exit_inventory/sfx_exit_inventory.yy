@@ -10,7 +10,7 @@
   "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.5,
+  "duration":0.15625851,
   "exportDir":"",
   "name":"sfx_exit_inventory",
   "parent":{

@@ -16,7 +16,7 @@ depth = -9999
 
 // init custom cursor
 window_set_cursor(cr_none);
-cursor_sprite = spr_cursor_pointer;
+//cursor_sprite = spr_cursor_pointer;
 
 power_line_to_draw = [];
 power_acquired = false;

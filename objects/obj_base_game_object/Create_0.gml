@@ -4,7 +4,7 @@ enum OBJ_TYPE {
 }
 
 
-
+player_is_hovering_over_me = false;
 
 // info for current interactive game object 
 game_obj_type = noone;

@@ -10,7 +10,7 @@ if (position_meeting(mouse_x, mouse_y, id)) {
 		
 			var _playerInst = instance_find(obj_player, 0);
 			_playerInst.current_item_equipped = current_item;
-			cursor_sprite = _playerInst.current_item_equipped.sprite;
+			//cursor_sprite = _playerInst.current_item_equipped.sprite;
 		}
 	}
 } 

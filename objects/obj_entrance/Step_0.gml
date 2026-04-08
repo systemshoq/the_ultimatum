@@ -1,3 +1,5 @@
+event_inherited();
+
 if (target_room == room_hanging_note) {
 	if (obj_itemManager.item_list."Key".acquired) {	
 		instance_destroy();
